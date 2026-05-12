@@ -1,0 +1,501 @@
+﻿order_id,order_date,ship_date,customer_id,segment,country,city,state,region,product_id,category,sub_category,product_name,sales,month,year
+ORD-1001,2021-02-22,2021-02-23,CUST-423,Corporate,United States,Alexiston,Alaska,Central,PROD-3154,Technology,Phones,As Phones,976.27,Feb,2021
+ORD-1002,2021-10-04,2021-10-07,CUST-809,Corporate,United States,New Justin,Ohio,South,PROD-5240,Technology,Phones,Treatment Phones,18.68,Oct,2021
+ORD-1003,2021-03-30,2021-04-04,CUST-745,Home Office,United States,Tonihaven,Mississippi,Central,PROD-5167,Office Supplies,Binders,Able Binders,494.72,Mar,2021
+ORD-1004,2020-02-09,2020-02-11,CUST-542,Home Office,United States,New Henry,Arkansas,Central,PROD-9982,Technology,Accessories,Indeed Accessories,630.77,Feb,2020
+ORD-1005,2020-01-31,2020-02-04,CUST-403,Corporate,United States,Hallville,South Dakota,Central,PROD-8762,Technology,Phones,Might Phones,322.69,Jan,2020
+ORD-1006,2021-01-07,2021-01-09,CUST-666,Consumer,United States,Chelseaton,South Carolina,Central,PROD-7980,Furniture,Tables,Woman Tables,1388.48,Jan,2021
+ORD-1007,2020-04-29,2020-05-01,CUST-587,Consumer,United States,Connerfort,California,Central,PROD-6320,Office Supplies,Storage,Have Storage,226.51,Apr,2020
+ORD-1008,2021-02-17,2021-02-21,CUST-416,Home Office,United States,North Derrick,Indiana,East,PROD-4951,Technology,Machines,Meet Machines,1435.64,Feb,2021
+ORD-1009,2022-01-10,2022-01-13,CUST-186,Home Office,United States,Williamsonshire,Hawaii,South,PROD-5424,Technology,Phones,Your Phones,1907.61,Jan,2022
+ORD-1010,2022-05-18,2022-05-22,CUST-985,Corporate,United States,Port Debbie,Ohio,West,PROD-7998,Technology,Phones,Discover Phones,971.21,May,2022
+ORD-1011,2022-07-30,2022-07-31,CUST-502,Home Office,United States,Kimberg,Vermont,Central,PROD-5172,Office Supplies,Binders,Help Binders,1733.85,Jul,2022
+ORD-1012,2021-01-03,2021-01-06,CUST-353,Consumer,United States,Munozview,Hawaii,West,PROD-8694,Office Supplies,Paper,Morning Paper,572.25,Jan,2021
+ORD-1013,2021-07-23,2021-07-26,CUST-612,Corporate,United States,Gordonton,Illinois,Central,PROD-6226,Technology,Accessories,Worry Accessories,1154.73,Jul,2021
+ORD-1014,2020-02-03,2020-02-07,CUST-732,Corporate,United States,Parsonsfurt,West Virginia,Central,PROD-9419,Technology,Accessories,American Accessories,1343.15,Feb,2020
+ORD-1015,2021-06-12,2021-06-16,CUST-223,Corporate,United States,Terristad,Washington,West,PROD-1701,Office Supplies,Storage,Adult Storage,1198.34,Jun,2021
+ORD-1016,2021-05-11,2021-05-15,CUST-322,Corporate,United States,West Sergioburgh,South Dakota,East,PROD-6355,Office Supplies,Binders,Appear Binders,372.75,May,2021
+ORD-1017,2022-04-12,2022-04-15,CUST-534,Home Office,United States,New Lorihaven,Wyoming,South,PROD-4682,Technology,Accessories,Travel Accessories,153.48,Apr,2022
+ORD-1018,2022-02-23,2022-02-24,CUST-379,Consumer,United States,Port Kendra,Rhode Island,South,PROD-2160,Furniture,Tables,Left Tables,1649.58,Feb,2022
+ORD-1019,2020-10-20,2020-10-22,CUST-912,Corporate,United States,Leahside,West Virginia,South,PROD-7343,Office Supplies,Storage,Finish Storage,763.77,Oct,2020
+ORD-1020,2022-05-27,2022-05-29,CUST-318,Consumer,United States,Port Melissachester,Indiana,Central,PROD-3941,Furniture,Chairs,Ok Chairs,382.79,May,2022
+ORD-1021,2020-09-12,2020-09-17,CUST-372,Home Office,United States,Grahamville,Alabama,South,PROD-8023,Office Supplies,Paper,Term Paper,843.95,Sep,2020
+ORD-1022,2021-07-02,2021-07-05,CUST-324,Home Office,United States,East David,Idaho,East,PROD-6533,Technology,Machines,Call Machines,394.72,Jul,2021
+ORD-1023,2020-09-07,2020-09-11,CUST-781,Home Office,United States,North Thomas,Alaska,Central,PROD-3678,Technology,Phones,Concern Phones,590.38,Sep,2020
+ORD-1024,2022-04-06,2022-04-07,CUST-534,Home Office,United States,South Jacqueline,North Carolina,West,PROD-3486,Furniture,Bookcases,Call Bookcases,856.49,Apr,2022
+ORD-1025,2021-08-18,2021-08-23,CUST-224,Home Office,United States,Lake Jonathantown,Louisiana,East,PROD-8189,Office Supplies,Binders,Difference Binders,1908.08,Aug,2021
+ORD-1026,2022-07-13,2022-07-14,CUST-536,Corporate,United States,Lake Dustin,New Mexico,Central,PROD-2764,Technology,Machines,Deal Machines,1310.73,Jul,2022
+ORD-1027,2021-09-30,2021-10-05,CUST-243,Consumer,United States,Alyssaburgh,New Mexico,West,PROD-3176,Furniture,Bookcases,Final Bookcases,1745.66,Sep,2021
+ORD-1028,2022-09-02,2022-09-06,CUST-161,Consumer,United States,Matthewside,Idaho,South,PROD-1851,Furniture,Tables,Argue Tables,371.34,Sep,2022
+ORD-1029,2021-04-13,2021-04-14,CUST-592,Consumer,United States,Ruizmouth,Rhode Island,Central,PROD-4382,Technology,Machines,Receive Machines,1805.32,Apr,2021
+ORD-1030,2020-06-24,2020-06-28,CUST-767,Home Office,United States,West Thomas,California,South,PROD-2384,Technology,Machines,Plant Machines,546.68,Jun,2020
+ORD-1031,2021-12-15,2021-12-16,CUST-112,Home Office,United States,Port Deborah,Hawaii,West,PROD-3025,Office Supplies,Paper,Pressure Paper,1374.31,Dec,2021
+ORD-1032,2020-12-03,2020-12-08,CUST-345,Corporate,United States,Port Kathy,California,South,PROD-4797,Technology,Phones,Baby Phones,831.84,Dec,2020
+ORD-1033,2022-04-30,2022-05-01,CUST-207,Corporate,United States,New Anthonyfurt,Oregon,East,PROD-4712,Furniture,Bookcases,Simply Bookcases,892.38,Apr,2022
+ORD-1034,2020-01-26,2020-01-31,CUST-590,Home Office,United States,Colemanside,Ohio,Central,PROD-6990,Furniture,Bookcases,Tell Bookcases,1263.38,Jan,2020
+ORD-1035,2021-10-08,2021-10-09,CUST-481,Consumer,United States,West Micheal,Utah,East,PROD-7606,Furniture,Bookcases,Low Bookcases,1252.69,Oct,2021
+ORD-1036,2021-02-09,2021-02-12,CUST-542,Consumer,United States,South Christopherchester,Rhode Island,Central,PROD-4876,Furniture,Chairs,Worry Chairs,934.9,Feb,2021
+ORD-1037,2020-06-17,2020-06-20,CUST-435,Consumer,United States,South Jennaberg,Florida,Central,PROD-5484,Office Supplies,Storage,Form Storage,979.11,Jun,2020
+ORD-1038,2020-01-03,2020-01-04,CUST-411,Consumer,United States,Huertahaven,Nebraska,West,PROD-6583,Technology,Phones,Institution Phones,966.31,Jan,2020
+ORD-1039,2022-06-26,2022-06-29,CUST-810,Home Office,United States,New Maryfurt,Arkansas,East,PROD-9523,Technology,Accessories,Indicate Accessories,1607.25,Jun,2022
+ORD-1040,2021-06-30,2021-07-03,CUST-431,Consumer,United States,Port Johnberg,Iowa,West,PROD-2069,Office Supplies,Binders,Exist Binders,250.65,Jun,2021
+ORD-1041,2022-07-18,2022-07-21,CUST-128,Home Office,United States,Lynnstad,Georgia,Central,PROD-3603,Technology,Accessories,Senior Accessories,1389.22,Jul,2022
+ORD-1042,2020-12-25,2020-12-26,CUST-217,Corporate,United States,New Jermaineborough,Alabama,Central,PROD-2128,Furniture,Chairs,Market Chairs,1462.86,Dec,2020
+ORD-1043,2021-04-11,2021-04-16,CUST-393,Home Office,United States,East Edwardshire,Washington,East,PROD-9647,Technology,Machines,Relationship Machines,700.65,Apr,2021
+ORD-1044,2021-06-25,2021-06-26,CUST-931,Home Office,United States,West James,Washington,West,PROD-3367,Office Supplies,Storage,Next Storage,1917.29,Jun,2021
+ORD-1045,2021-09-11,2021-09-14,CUST-171,Home Office,United States,Millerstad,Missouri,West,PROD-8827,Technology,Accessories,Across Accessories,77.72,Sep,2021
+ORD-1046,2022-07-12,2022-07-17,CUST-503,Home Office,United States,Jefferyshire,Arizona,South,PROD-6696,Furniture,Bookcases,Everybody Bookcases,912.04,Jul,2022
+ORD-1047,2020-03-18,2020-03-21,CUST-818,Home Office,United States,Kathymouth,Indiana,East,PROD-6319,Technology,Machines,Play Machines,374.6,Mar,2020
+ORD-1048,2020-02-17,2020-02-19,CUST-805,Home Office,United States,Whiteborough,Wisconsin,East,PROD-5379,Technology,Machines,Different Machines,788.11,Feb,2020
+ORD-1049,2022-03-24,2022-03-29,CUST-652,Consumer,United States,Bradfordshire,Arkansas,Central,PROD-7754,Office Supplies,Storage,If Storage,943.46,Mar,2022
+ORD-1050,2022-02-17,2022-02-20,CUST-893,Home Office,United States,New Gabrielleburgh,Texas,Central,PROD-1005,Technology,Accessories,Position Accessories,1930.55,Feb,2022
+ORD-1051,2022-02-22,2022-02-24,CUST-538,Corporate,United States,South Lindamouth,Michigan,West,PROD-2195,Furniture,Bookcases,Which Bookcases,1062.69,Feb,2022
+ORD-1052,2020-03-24,2020-03-26,CUST-949,Corporate,United States,New Amberfort,West Virginia,South,PROD-5382,Furniture,Chairs,Yeah Chairs,489.57,Mar,2020
+ORD-1053,2022-02-23,2022-02-25,CUST-260,Corporate,United States,Port William,Alabama,West,PROD-4314,Technology,Machines,Knowledge Machines,1113.08,Feb,2022
+ORD-1054,2021-03-17,2021-03-19,CUST-889,Home Office,United States,North David,Idaho,East,PROD-9242,Technology,Accessories,Matter Accessories,1875.87,Mar,2021
+ORD-1055,2020-06-15,2020-06-19,CUST-922,Consumer,United States,Montgomeryshire,New York,South,PROD-8813,Furniture,Chairs,Race Chairs,175.1,Jun,2020
+ORD-1056,2022-09-26,2022-09-30,CUST-142,Corporate,United States,Weaverfort,Louisiana,West,PROD-5520,Furniture,Bookcases,Hair Bookcases,333,Sep,2022
+ORD-1057,2022-04-18,2022-04-23,CUST-535,Home Office,United States,Robertsstad,Maryland,Central,PROD-7242,Furniture,Tables,Painting Tables,1303.68,Apr,2022
+ORD-1058,2020-03-09,2020-03-13,CUST-363,Home Office,United States,Cynthiamouth,Rhode Island,West,PROD-7210,Office Supplies,Binders,Must Binders,1577.27,Mar,2020
+ORD-1059,2022-03-23,2022-03-27,CUST-983,Consumer,United States,West Mark,Alabama,Central,PROD-7786,Furniture,Bookcases,Dog Bookcases,1168.35,Mar,2022
+ORD-1060,2020-05-21,2020-05-25,CUST-143,Corporate,United States,Ashleybury,Maine,West,PROD-6328,Office Supplies,Binders,Message Binders,1975.08,May,2020
+ORD-1061,2021-03-24,2021-03-26,CUST-388,Corporate,United States,New Sarashire,Mississippi,Central,PROD-3967,Furniture,Chairs,Population Chairs,1283.17,Mar,2021
+ORD-1062,2021-08-11,2021-08-12,CUST-301,Home Office,United States,Garciashire,Indiana,West,PROD-9646,Furniture,Tables,Sport Tables,320.58,Aug,2021
+ORD-1063,2021-12-07,2021-12-12,CUST-110,Home Office,United States,Joseberg,New Jersey,South,PROD-6359,Furniture,Bookcases,Dog Bookcases,1719.86,Dec,2021
+ORD-1064,2020-02-16,2020-02-19,CUST-850,Consumer,United States,South Jenniferhaven,Wyoming,East,PROD-5429,Technology,Machines,Fear Machines,173.04,Feb,2020
+ORD-1065,2021-11-14,2021-11-16,CUST-304,Consumer,United States,New Christophermouth,Wyoming,Central,PROD-7235,Furniture,Chairs,Magazine Chairs,731.57,Nov,2021
+ORD-1066,2020-11-01,2020-11-05,CUST-499,Home Office,United States,Edwinville,Louisiana,South,PROD-7916,Furniture,Chairs,Quality Chairs,1420.95,Nov,2020
+ORD-1067,2022-06-04,2022-06-09,CUST-610,Home Office,United States,North Debbie,Arkansas,Central,PROD-1224,Technology,Accessories,Control Accessories,681.57,Jun,2022
+ORD-1068,2022-02-19,2022-02-20,CUST-660,Consumer,United States,New Paulfort,Idaho,Central,PROD-3115,Furniture,Chairs,The Chairs,1796.01,Feb,2022
+ORD-1069,2022-02-07,2022-02-09,CUST-905,Home Office,United States,East Linda,Colorado,East,PROD-9219,Furniture,Tables,Thousand Tables,1740.9,Feb,2022
+ORD-1070,2021-03-28,2021-03-29,CUST-786,Home Office,United States,East Laurenfurt,Virginia,Central,PROD-9941,Furniture,Chairs,Scientist Chairs,1605.61,Mar,2021
+ORD-1071,2022-05-03,2022-05-08,CUST-600,Home Office,United States,South Amyshire,Massachusetts,East,PROD-3237,Furniture,Chairs,Tend Chairs,1427.09,May,2022
+ORD-1072,2020-04-12,2020-04-13,CUST-151,Consumer,United States,Port Donnamouth,California,West,PROD-9983,Furniture,Tables,By Tables,1982.44,Apr,2020
+ORD-1073,2021-01-26,2021-01-28,CUST-358,Consumer,United States,New Jenniferborough,Montana,South,PROD-3372,Office Supplies,Binders,Word Binders,144.66,Jan,2021
+ORD-1074,2020-02-08,2020-02-12,CUST-363,Consumer,United States,Joshuaburgh,New York,East,PROD-8117,Furniture,Bookcases,Learn Bookcases,1058.11,Feb,2020
+ORD-1075,2020-07-25,2020-07-27,CUST-792,Corporate,United States,Shellybury,Hawaii,West,PROD-2481,Office Supplies,Storage,Everything Storage,460.99,Jul,2020
+ORD-1076,2020-03-08,2020-03-11,CUST-555,Consumer,United States,Jeffreymouth,Kentucky,Central,PROD-9858,Technology,Phones,Visit Phones,1529.19,Mar,2020
+ORD-1077,2022-05-18,2022-05-21,CUST-791,Home Office,United States,South David,Nebraska,West,PROD-5917,Technology,Machines,Economic Machines,1837.9,May,2022
+ORD-1078,2020-03-02,2020-03-04,CUST-235,Consumer,United States,Masonville,Mississippi,Central,PROD-5412,Furniture,Tables,Own Tables,1581.08,Mar,2020
+ORD-1079,2022-01-01,2022-01-04,CUST-664,Corporate,United States,Tanyamouth,Utah,Central,PROD-3843,Office Supplies,Storage,Right Storage,1362.47,Jan,2022
+ORD-1080,2020-06-27,2020-06-28,CUST-322,Corporate,United States,Shannonbury,South Carolina,West,PROD-7579,Technology,Phones,Laugh Phones,77.33,Jun,2020
+ORD-1081,2022-04-19,2022-04-23,CUST-196,Home Office,United States,Starkmouth,Delaware,South,PROD-5659,Office Supplies,Binders,Toward Binders,1594.87,Apr,2022
+ORD-1082,2020-04-01,2020-04-05,CUST-304,Corporate,United States,South Yolandaborough,New York,Central,PROD-1420,Furniture,Chairs,Throw Chairs,1013.81,Apr,2020
+ORD-1083,2022-05-25,2022-05-27,CUST-968,Consumer,United States,Taylorstad,Connecticut,Central,PROD-9163,Office Supplies,Binders,Its Binders,1798.49,May,2022
+ORD-1084,2022-04-01,2022-04-05,CUST-793,Corporate,United States,Bradleychester,Mississippi,Central,PROD-7448,Furniture,Tables,College Tables,1202.88,Apr,2022
+ORD-1085,2021-05-28,2021-06-01,CUST-744,Home Office,United States,Jeremyberg,South Dakota,South,PROD-7197,Technology,Phones,Never Phones,509.73,May,2021
+ORD-1086,2022-02-09,2022-02-10,CUST-549,Corporate,United States,North Victoriaberg,Wyoming,South,PROD-8760,Technology,Phones,Experience Phones,759.76,Feb,2022
+ORD-1087,2022-05-12,2022-05-17,CUST-759,Home Office,United States,New Lee,Vermont,East,PROD-4750,Furniture,Tables,Partner Tables,195.75,May,2022
+ORD-1088,2022-08-08,2022-08-13,CUST-665,Home Office,United States,East Robert,Minnesota,South,PROD-6783,Technology,Phones,Say Phones,1506.52,Aug,2022
+ORD-1089,2020-01-24,2020-01-25,CUST-274,Consumer,United States,Kellybury,Iowa,South,PROD-9334,Office Supplies,Paper,Leader Paper,1467.47,Jan,2020
+ORD-1090,2021-07-12,2021-07-14,CUST-419,Home Office,United States,Lake Jennifer,Kansas,South,PROD-5956,Furniture,Tables,Product Tables,773.4,Jul,2021
+ORD-1091,2022-02-05,2022-02-09,CUST-223,Home Office,United States,Thomasmouth,Oklahoma,West,PROD-1921,Furniture,Tables,Together Tables,1765.03,Feb,2022
+ORD-1092,2021-06-20,2021-06-24,CUST-132,Consumer,United States,North Alexandriaport,Illinois,South,PROD-8106,Office Supplies,Paper,Growth Paper,1441,Jun,2021
+ORD-1093,2020-02-26,2020-03-01,CUST-682,Corporate,United States,Michaelstad,South Dakota,East,PROD-4585,Furniture,Tables,Anyone Tables,1510.8,Feb,2020
+ORD-1094,2021-11-27,2021-11-28,CUST-355,Corporate,United States,West Kendra,Nebraska,Central,PROD-7787,Office Supplies,Paper,Culture Paper,1600.62,Nov,2021
+ORD-1095,2021-02-03,2021-02-04,CUST-708,Corporate,United States,Jacksonfort,North Dakota,West,PROD-8428,Furniture,Tables,Appear Tables,1954.67,Feb,2021
+ORD-1096,2020-07-11,2020-07-12,CUST-960,Home Office,United States,Lisaview,Missouri,South,PROD-1951,Furniture,Bookcases,Write Bookcases,181.85,Jul,2020
+ORD-1097,2021-10-04,2021-10-08,CUST-765,Consumer,United States,Shortmouth,Texas,East,PROD-7394,Furniture,Tables,Conference Tables,1794.08,Oct,2021
+ORD-1098,2022-03-07,2022-03-11,CUST-884,Home Office,United States,North Carriefurt,Vermont,West,PROD-2692,Furniture,Bookcases,Man Bookcases,1063.69,Mar,2022
+ORD-1099,2020-12-16,2020-12-19,CUST-462,Consumer,United States,Port Nicholas,West Virginia,West,PROD-8441,Technology,Machines,Claim Machines,1046.12,Dec,2020
+ORD-1100,2021-09-16,2021-09-17,CUST-334,Home Office,United States,Kellyshire,South Dakota,West,PROD-7422,Technology,Machines,Amount Machines,131.38,Sep,2021
+ORD-1101,2021-04-18,2021-04-22,CUST-227,Corporate,United States,Morganshire,Minnesota,West,PROD-9779,Technology,Phones,Soldier Phones,1370.09,Apr,2021
+ORD-1102,2021-10-16,2021-10-17,CUST-938,Consumer,United States,Nicoletown,Idaho,West,PROD-3033,Furniture,Bookcases,Finish Bookcases,1214.95,Oct,2021
+ORD-1103,2022-05-26,2022-05-29,CUST-826,Consumer,United States,North Debbie,Arkansas,South,PROD-8402,Technology,Accessories,Back Accessories,1227.02,May,2022
+ORD-1104,2021-01-11,2021-01-12,CUST-987,Home Office,United States,Dianeborough,Arizona,East,PROD-2009,Furniture,Bookcases,Sell Bookcases,555.13,Jan,2021
+ORD-1105,2020-09-03,2020-09-08,CUST-360,Corporate,United States,Weberview,Oregon,East,PROD-8487,Furniture,Bookcases,On Bookcases,1669.72,Sep,2020
+ORD-1106,2022-04-19,2022-04-22,CUST-463,Corporate,United States,Port Stephen,South Carolina,South,PROD-4450,Furniture,Chairs,Big Chairs,296.61,Apr,2022
+ORD-1107,2021-06-02,2021-06-05,CUST-338,Home Office,United States,Bennettburgh,Alabama,East,PROD-9625,Technology,Phones,Father Phones,1614.69,Jun,2021
+ORD-1108,2022-09-07,2022-09-12,CUST-258,Corporate,United States,Josephhaven,New Jersey,West,PROD-5276,Technology,Machines,Month Machines,439.64,Sep,2022
+ORD-1109,2022-07-24,2022-07-26,CUST-701,Consumer,United States,Port Jessicafort,Rhode Island,East,PROD-9817,Furniture,Bookcases,My Bookcases,1421.42,Jul,2022
+ORD-1110,2022-05-13,2022-05-17,CUST-260,Home Office,United States,West Denisebury,New Mexico,South,PROD-8403,Technology,Machines,Clearly Machines,1187.34,May,2022
+ORD-1111,2022-07-26,2022-07-30,CUST-949,Corporate,United States,Danielmouth,Oregon,West,PROD-2621,Furniture,Tables,Dark Tables,393.19,Jul,2022
+ORD-1112,2022-06-07,2022-06-08,CUST-423,Home Office,United States,Leonardtown,North Dakota,South,PROD-3821,Office Supplies,Binders,Suggest Binders,1014.16,Jun,2022
+ORD-1113,2021-02-27,2021-03-04,CUST-268,Home Office,United States,Williamburgh,Wisconsin,South,PROD-4229,Office Supplies,Paper,Room Paper,1152.13,Feb,2021
+ORD-1114,2021-03-02,2021-03-04,CUST-151,Home Office,United States,Joshuabury,Mississippi,West,PROD-4868,Technology,Phones,Part Phones,939.84,Mar,2021
+ORD-1115,2020-10-06,2020-10-09,CUST-751,Consumer,United States,Port Danielberg,Tennessee,West,PROD-3451,Technology,Accessories,Know Accessories,1134.55,Oct,2020
+ORD-1116,2022-09-09,2022-09-10,CUST-426,Consumer,United States,Mcdowellport,Michigan,West,PROD-4228,Technology,Phones,Save Phones,237.95,Sep,2022
+ORD-1117,2020-09-13,2020-09-17,CUST-523,Consumer,United States,East Michele,Connecticut,South,PROD-6446,Office Supplies,Binders,Political Binders,1832.05,Sep,2020
+ORD-1118,2021-10-15,2021-10-16,CUST-599,Home Office,United States,Lake Thomasshire,Arkansas,West,PROD-9746,Furniture,Bookcases,Lead Bookcases,665.45,Oct,2021
+ORD-1119,2021-07-02,2021-07-07,CUST-852,Consumer,United States,Port Roger,Oklahoma,East,PROD-4406,Technology,Accessories,Effect Accessories,1665.23,Jul,2021
+ORD-1120,2020-02-13,2020-02-15,CUST-367,Corporate,United States,Wisebury,North Carolina,West,PROD-8721,Office Supplies,Storage,Beat Storage,1968.04,Feb,2020
+ORD-1121,2020-03-31,2020-04-03,CUST-483,Corporate,United States,Pettyfort,Louisiana,South,PROD-8934,Furniture,Tables,Direction Tables,1336.93,Mar,2020
+ORD-1122,2020-09-24,2020-09-28,CUST-350,Consumer,United States,Adamborough,Michigan,South,PROD-9142,Furniture,Tables,Less Tables,947.1,Sep,2020
+ORD-1123,2022-06-29,2022-07-03,CUST-489,Corporate,United States,Benjaminmouth,Rhode Island,Central,PROD-9246,Technology,Phones,Mind Phones,220.84,Jun,2022
+ORD-1124,2021-05-30,2021-05-31,CUST-633,Home Office,United States,Olsonfurt,Maine,East,PROD-3870,Furniture,Tables,Book Tables,516.05,May,2021
+ORD-1125,2020-11-29,2020-12-04,CUST-703,Corporate,United States,Patelberg,New Hampshire,South,PROD-1734,Furniture,Chairs,Main Chairs,1735.39,Nov,2020
+ORD-1126,2022-05-21,2022-05-26,CUST-246,Consumer,United States,Port Kevin,Indiana,Central,PROD-9609,Technology,Machines,Ten Machines,1010.62,May,2022
+ORD-1127,2020-01-31,2020-02-05,CUST-442,Corporate,United States,Clairefort,Montana,South,PROD-6303,Office Supplies,Binders,Property Binders,173.3,Jan,2020
+ORD-1128,2020-11-29,2020-12-01,CUST-680,Corporate,United States,North Jaredmouth,Illinois,East,PROD-7572,Technology,Machines,Allow Machines,720.01,Nov,2020
+ORD-1129,2020-09-25,2020-09-27,CUST-850,Home Office,United States,Gonzalezview,Colorado,East,PROD-2439,Technology,Accessories,He Accessories,429.51,Sep,2020
+ORD-1130,2020-10-19,2020-10-20,CUST-976,Consumer,United States,Port Christopher,Delaware,South,PROD-2160,Furniture,Tables,Record Tables,1878.15,Oct,2020
+ORD-1131,2022-08-14,2022-08-16,CUST-787,Consumer,United States,South Gary,Maine,South,PROD-5864,Office Supplies,Storage,Present Storage,39.17,Aug,2022
+ORD-1132,2022-05-22,2022-05-26,CUST-877,Corporate,United States,Watkinsmouth,North Dakota,South,PROD-2450,Furniture,Chairs,Stand Chairs,680.99,May,2022
+ORD-1133,2020-09-01,2020-09-02,CUST-896,Home Office,United States,Tylerberg,Arizona,East,PROD-8924,Technology,Phones,Give Phones,1753.18,Sep,2020
+ORD-1134,2022-02-10,2022-02-14,CUST-577,Consumer,United States,New Tiffany,North Carolina,South,PROD-1083,Furniture,Tables,Industry Tables,1454.07,Feb,2022
+ORD-1135,2020-10-25,2020-10-27,CUST-173,Consumer,United States,Ritterville,Hawaii,Central,PROD-4823,Technology,Machines,Threat Machines,780.36,Oct,2020
+ORD-1136,2020-03-21,2020-03-25,CUST-147,Consumer,United States,East Benjamin,Mississippi,Central,PROD-8007,Technology,Machines,Live Machines,647.7,Mar,2020
+ORD-1137,2020-11-06,2020-11-10,CUST-572,Corporate,United States,Nicholasview,Oregon,East,PROD-9660,Furniture,Chairs,Minute Chairs,1853.02,Nov,2020
+ORD-1138,2022-08-06,2022-08-08,CUST-729,Corporate,United States,Port Tamaraport,California,East,PROD-5571,Office Supplies,Storage,Fish Storage,988.51,Aug,2022
+ORD-1139,2022-08-13,2022-08-15,CUST-243,Home Office,United States,Ryanfurt,Arizona,Central,PROD-7958,Office Supplies,Storage,Marriage Storage,1506.72,Aug,2022
+ORD-1140,2020-08-09,2020-08-14,CUST-204,Home Office,United States,Lake Kathleen,West Virginia,South,PROD-3017,Technology,Phones,Quality Phones,1953.2,Aug,2020
+ORD-1141,2021-04-21,2021-04-26,CUST-456,Consumer,United States,South Maria,California,West,PROD-1475,Furniture,Tables,Nation Tables,427.21,Apr,2021
+ORD-1142,2020-11-25,2020-11-29,CUST-250,Home Office,United States,North Carolynshire,Maine,Central,PROD-2831,Furniture,Bookcases,Final Bookcases,537.15,Nov,2020
+ORD-1143,2021-07-29,2021-08-02,CUST-556,Consumer,United States,East Stephen,New Hampshire,East,PROD-2427,Furniture,Bookcases,Her Bookcases,1622.59,Jul,2021
+ORD-1144,2022-01-04,2022-01-06,CUST-163,Home Office,United States,Andrewland,New Hampshire,East,PROD-2010,Technology,Accessories,Certain Accessories,1967.25,Jan,2022
+ORD-1145,2021-09-27,2021-10-02,CUST-254,Home Office,United States,Patrickfort,Arizona,Central,PROD-9728,Technology,Accessories,Process Accessories,1488.42,Sep,2021
+ORD-1146,2020-02-29,2020-03-02,CUST-931,Consumer,United States,West Sarah,Wisconsin,Central,PROD-8145,Technology,Accessories,Claim Accessories,1471.39,Feb,2020
+ORD-1147,2022-05-18,2022-05-20,CUST-402,Corporate,United States,Robinsonchester,North Dakota,South,PROD-7282,Technology,Phones,Eight Phones,512.3,May,2022
+ORD-1148,2022-04-12,2022-04-13,CUST-778,Corporate,United States,Englishville,Kansas,West,PROD-2700,Office Supplies,Paper,No Paper,1017.04,Apr,2022
+ORD-1149,2020-05-14,2020-05-16,CUST-397,Corporate,United States,Hernandezmouth,Utah,West,PROD-4240,Office Supplies,Binders,Down Binders,1277.33,May,2020
+ORD-1150,2021-05-19,2021-05-21,CUST-200,Consumer,United States,Suzannemouth,South Carolina,Central,PROD-6395,Furniture,Chairs,Guy Chairs,1456.3,May,2021
+ORD-1151,2022-03-26,2022-03-31,CUST-492,Consumer,United States,North Crystal,Massachusetts,South,PROD-6110,Furniture,Chairs,Explain Chairs,1725.8,Mar,2022
+ORD-1152,2021-08-10,2021-08-13,CUST-685,Home Office,United States,Nelsonmouth,Minnesota,South,PROD-9502,Furniture,Tables,Middle Tables,564.36,Aug,2021
+ORD-1153,2022-05-25,2022-05-28,CUST-648,Consumer,United States,East Aprilchester,North Dakota,West,PROD-1906,Office Supplies,Storage,Listen Storage,1745.59,May,2022
+ORD-1154,2020-10-05,2020-10-08,CUST-189,Consumer,United States,Manuelland,Tennessee,East,PROD-2123,Office Supplies,Paper,Suffer Paper,113.43,Oct,2020
+ORD-1155,2021-08-15,2021-08-17,CUST-186,Consumer,United States,Danielside,South Dakota,Central,PROD-1897,Office Supplies,Storage,News Storage,1330.34,Aug,2021
+ORD-1156,2022-06-06,2022-06-07,CUST-959,Home Office,United States,Silvamouth,Maryland,East,PROD-9051,Technology,Machines,Only Machines,1833.25,Jun,2022
+ORD-1157,2021-03-03,2021-03-08,CUST-952,Home Office,United States,North Lindsey,Massachusetts,East,PROD-2704,Office Supplies,Binders,Work Binders,309.87,Mar,2021
+ORD-1158,2020-09-03,2020-09-08,CUST-187,Corporate,United States,Port John,New Jersey,East,PROD-9902,Furniture,Bookcases,Far Bookcases,1874.68,Sep,2020
+ORD-1159,2020-11-01,2020-11-05,CUST-292,Consumer,United States,New Nicole,Washington,South,PROD-6990,Office Supplies,Storage,Meeting Storage,1131.35,Nov,2020
+ORD-1160,2020-10-20,2020-10-23,CUST-765,Corporate,United States,Hollowayland,Kansas,South,PROD-5440,Office Supplies,Binders,Owner Binders,531.81,Oct,2020
+ORD-1161,2020-08-11,2020-08-16,CUST-189,Corporate,United States,North Charlesfurt,West Virginia,South,PROD-6230,Technology,Phones,Speech Phones,16.69,Aug,2020
+ORD-1162,2021-07-04,2021-07-07,CUST-520,Corporate,United States,South Eduardoville,Arkansas,Central,PROD-1272,Office Supplies,Binders,Act Binders,1589.87,Jul,2021
+ORD-1163,2020-04-29,2020-05-02,CUST-461,Consumer,United States,Cynthiamouth,Iowa,East,PROD-7387,Office Supplies,Binders,No Binders,1291.96,Apr,2020
+ORD-1164,2020-11-02,2020-11-06,CUST-924,Home Office,United States,Padillaview,Utah,South,PROD-2369,Technology,Phones,Understand Phones,1598.66,Nov,2020
+ORD-1165,2020-09-24,2020-09-25,CUST-433,Home Office,United States,Nicholasland,Connecticut,South,PROD-8269,Furniture,Bookcases,In Bookcases,303.5,Sep,2020
+ORD-1166,2021-10-16,2021-10-18,CUST-843,Consumer,United States,New Michael,Nebraska,East,PROD-7097,Technology,Phones,Consider Phones,1842.91,Oct,2021
+ORD-1167,2022-08-15,2022-08-18,CUST-513,Consumer,United States,Estradaburgh,Washington,South,PROD-4330,Furniture,Bookcases,Season Bookcases,1725.59,Aug,2022
+ORD-1168,2020-11-18,2020-11-19,CUST-592,Consumer,United States,Donaldborough,Nevada,Central,PROD-2408,Technology,Machines,Act Machines,971.3,Nov,2020
+ORD-1169,2020-06-09,2020-06-10,CUST-916,Corporate,United States,Rhondafort,Nevada,Central,PROD-6716,Furniture,Chairs,Your Chairs,1126.84,Jun,2020
+ORD-1170,2022-08-22,2022-08-25,CUST-125,Consumer,United States,West Caitlynborough,Nevada,South,PROD-4496,Technology,Machines,Cause Machines,815.51,Aug,2022
+ORD-1171,2022-02-15,2022-02-18,CUST-901,Home Office,United States,Marshfort,Montana,Central,PROD-3997,Technology,Machines,From Machines,954.76,Feb,2022
+ORD-1172,2020-09-06,2020-09-08,CUST-866,Consumer,United States,Joannastad,Arkansas,West,PROD-4382,Furniture,Chairs,Country Chairs,1007.91,Sep,2020
+ORD-1173,2021-01-21,2021-01-26,CUST-294,Home Office,United States,Phelpsmouth,Wyoming,Central,PROD-8961,Technology,Phones,Positive Phones,966.69,Jan,2021
+ORD-1174,2020-11-26,2020-11-27,CUST-936,Consumer,United States,Rowlandmouth,California,South,PROD-9688,Furniture,Tables,Purpose Tables,1090.42,Nov,2020
+ORD-1175,2022-06-05,2022-06-07,CUST-975,Corporate,United States,Huynhstad,Rhode Island,South,PROD-3096,Office Supplies,Paper,Reality Paper,1204.56,Jun,2022
+ORD-1176,2022-05-08,2022-05-12,CUST-999,Corporate,United States,Tylerstad,Hawaii,East,PROD-7075,Office Supplies,Paper,Dark Paper,614.38,May,2022
+ORD-1177,2021-04-13,2021-04-15,CUST-449,Consumer,United States,New Matthewborough,Illinois,East,PROD-1063,Technology,Accessories,Particularly Accessories,1531.71,Apr,2021
+ORD-1178,2021-12-20,2021-12-25,CUST-659,Consumer,United States,Williamburgh,Delaware,South,PROD-6085,Technology,Machines,Service Machines,1257.38,Dec,2021
+ORD-1179,2021-08-20,2021-08-24,CUST-838,Home Office,United States,West John,Kentucky,South,PROD-3141,Furniture,Tables,Year Tables,314.4,Aug,2021
+ORD-1180,2020-04-09,2020-04-10,CUST-834,Home Office,United States,South Briannafurt,South Dakota,Central,PROD-1887,Furniture,Bookcases,Attorney Bookcases,330.64,Apr,2020
+ORD-1181,2020-08-22,2020-08-24,CUST-640,Home Office,United States,Ginaland,Florida,East,PROD-3222,Furniture,Tables,Gun Tables,317.98,Aug,2020
+ORD-1182,2021-07-20,2021-07-25,CUST-427,Consumer,United States,East Danielleville,Oregon,East,PROD-8666,Furniture,Bookcases,Owner Bookcases,1813.23,Jul,2021
+ORD-1183,2022-01-29,2022-02-03,CUST-517,Home Office,United States,Andersonhaven,Arizona,West,PROD-8868,Technology,Phones,Certainly Phones,521.39,Jan,2022
+ORD-1184,2020-12-12,2020-12-14,CUST-170,Home Office,United States,West Victoria,Ohio,East,PROD-4894,Office Supplies,Binders,Job Binders,1080.72,Dec,2020
+ORD-1185,2021-08-28,2021-08-29,CUST-962,Home Office,United States,Terrelltown,South Dakota,East,PROD-3835,Technology,Accessories,Strong Accessories,887.14,Aug,2021
+ORD-1186,2020-02-23,2020-02-26,CUST-466,Consumer,United States,Leebury,New Jersey,South,PROD-2795,Office Supplies,Storage,Whether Storage,44.15,Feb,2020
+ORD-1187,2020-07-07,2020-07-10,CUST-491,Consumer,United States,Kristaborough,Alaska,East,PROD-5890,Office Supplies,Storage,Through Storage,1052.27,Jul,2020
+ORD-1188,2020-01-18,2020-01-22,CUST-457,Consumer,United States,Deanchester,Indiana,East,PROD-9990,Furniture,Tables,Step Tables,1576.39,Jan,2020
+ORD-1189,2021-04-27,2021-04-29,CUST-767,Corporate,United States,Katieview,Rhode Island,South,PROD-9584,Furniture,Chairs,Bit Chairs,1136.83,Apr,2021
+ORD-1190,2022-05-26,2022-05-27,CUST-364,Corporate,United States,Bowenmouth,Virginia,East,PROD-1516,Furniture,Tables,Record Tables,1816.04,May,2022
+ORD-1191,2020-03-31,2020-04-04,CUST-912,Consumer,United States,Gardnerport,Utah,East,PROD-6191,Technology,Accessories,Cover Accessories,651.65,Mar,2020
+ORD-1192,2021-12-07,2021-12-08,CUST-298,Home Office,United States,Port Cheyennemouth,New York,West,PROD-8437,Office Supplies,Storage,Set Storage,151.42,Dec,2021
+ORD-1193,2021-10-07,2021-10-09,CUST-881,Corporate,United States,Lake Colleen,Maine,Central,PROD-8379,Furniture,Bookcases,Suffer Bookcases,160.72,Oct,2021
+ORD-1194,2022-04-07,2022-04-09,CUST-811,Consumer,United States,New Bryantown,Arkansas,West,PROD-2665,Office Supplies,Binders,Budget Binders,1491.68,Apr,2022
+ORD-1195,2021-10-06,2021-10-11,CUST-710,Consumer,United States,North Julie,Delaware,South,PROD-3131,Furniture,Tables,Across Tables,205.07,Oct,2021
+ORD-1196,2022-01-07,2022-01-12,CUST-150,Home Office,United States,South Adamport,Arizona,Central,PROD-4101,Office Supplies,Paper,Special Paper,1276.32,Jan,2022
+ORD-1197,2020-03-05,2020-03-10,CUST-704,Corporate,United States,New Danielhaven,Minnesota,East,PROD-7906,Furniture,Bookcases,Will Bookcases,1927.48,Mar,2020
+ORD-1198,2022-03-08,2022-03-12,CUST-660,Home Office,United States,Lake Amandaton,Florida,Central,PROD-9809,Office Supplies,Paper,Seek Paper,860.72,Mar,2022
+ORD-1199,2021-10-05,2021-10-06,CUST-166,Home Office,United States,Lindseybury,Nebraska,West,PROD-6950,Technology,Accessories,Control Accessories,1978.99,Oct,2021
+ORD-1200,2020-11-11,2020-11-12,CUST-510,Consumer,United States,Port Kaylaport,Colorado,Central,PROD-6591,Office Supplies,Paper,Contain Paper,1286.33,Nov,2020
+ORD-1201,2020-06-10,2020-06-13,CUST-820,Corporate,United States,Lake Brandon,New Hampshire,South,PROD-3345,Office Supplies,Storage,Speak Storage,931.07,Jun,2020
+ORD-1202,2020-03-23,2020-03-25,CUST-826,Consumer,United States,Port Timothyshire,Delaware,East,PROD-5675,Office Supplies,Paper,For Paper,1584.78,Mar,2020
+ORD-1203,2021-08-13,2021-08-17,CUST-478,Corporate,United States,West Annette,Illinois,Central,PROD-4021,Technology,Accessories,Among Accessories,198.18,Aug,2021
+ORD-1204,2020-06-17,2020-06-18,CUST-367,Corporate,United States,Port Kyleland,West Virginia,East,PROD-1213,Furniture,Chairs,Together Chairs,1834.93,Jun,2020
+ORD-1205,2021-10-11,2021-10-16,CUST-409,Home Office,United States,North Bethany,Washington,Central,PROD-2175,Office Supplies,Binders,Walk Binders,1788.38,Oct,2021
+ORD-1206,2020-07-05,2020-07-10,CUST-334,Corporate,United States,Lake Linda,Colorado,South,PROD-7027,Technology,Accessories,Probably Accessories,1507.82,Jul,2020
+ORD-1207,2022-03-13,2022-03-16,CUST-127,Corporate,United States,Rodneytown,North Carolina,Central,PROD-6882,Office Supplies,Paper,And Paper,1787.64,Mar,2022
+ORD-1208,2020-02-10,2020-02-11,CUST-368,Consumer,United States,Terriburgh,South Carolina,South,PROD-4321,Technology,Accessories,Sense Accessories,1510.76,Feb,2020
+ORD-1209,2021-04-07,2021-04-08,CUST-693,Home Office,United States,Wheelerfurt,Florida,Central,PROD-1156,Furniture,Tables,Feeling Tables,725.73,Apr,2021
+ORD-1210,2022-04-23,2022-04-25,CUST-514,Corporate,United States,New Christopher,Tennessee,South,PROD-4416,Furniture,Chairs,Outside Chairs,917,Apr,2022
+ORD-1211,2020-12-10,2020-12-11,CUST-472,Home Office,United States,South Daniel,Georgia,Central,PROD-3715,Office Supplies,Storage,Start Storage,825.7,Dec,2020
+ORD-1212,2021-07-26,2021-07-29,CUST-737,Consumer,United States,North Patriciaton,Ohio,West,PROD-2747,Furniture,Tables,Avoid Tables,1686.27,Jul,2021
+ORD-1213,2022-07-01,2022-07-04,CUST-524,Corporate,United States,Huangchester,Washington,Central,PROD-2838,Technology,Accessories,Positive Accessories,774.33,Jul,2022
+ORD-1214,2020-07-18,2020-07-20,CUST-933,Consumer,United States,Lake Meredithside,Wyoming,West,PROD-8038,Office Supplies,Binders,Order Binders,1273.35,Jul,2020
+ORD-1215,2022-04-02,2022-04-04,CUST-405,Home Office,United States,Makaylaside,Montana,South,PROD-3412,Technology,Phones,Page Phones,947.61,Apr,2022
+ORD-1216,2022-01-20,2022-01-21,CUST-832,Consumer,United States,Joycechester,Missouri,West,PROD-4455,Office Supplies,Storage,Kind Storage,166.22,Jan,2022
+ORD-1217,2022-05-19,2022-05-24,CUST-221,Consumer,United States,Port Michael,Wyoming,West,PROD-7184,Furniture,Bookcases,Challenge Bookcases,886.96,May,2022
+ORD-1218,2022-02-02,2022-02-03,CUST-715,Consumer,United States,North Danielle,New Hampshire,Central,PROD-2542,Furniture,Tables,Him Tables,1305.8,Feb,2022
+ORD-1219,2022-04-27,2022-04-28,CUST-108,Home Office,United States,Nicholasstad,Michigan,East,PROD-9222,Furniture,Bookcases,Buy Bookcases,1430.7,Apr,2022
+ORD-1220,2020-07-11,2020-07-16,CUST-345,Corporate,United States,West Daisy,Ohio,West,PROD-2783,Furniture,Bookcases,World Bookcases,544.77,Jul,2020
+ORD-1221,2020-11-11,2020-11-15,CUST-692,Corporate,United States,Lorimouth,South Carolina,West,PROD-1004,Office Supplies,Paper,Into Paper,1073.59,Nov,2020
+ORD-1222,2020-01-21,2020-01-23,CUST-890,Corporate,United States,Lake Ginastad,New Mexico,South,PROD-3130,Office Supplies,Paper,Learn Paper,766.4,Jan,2020
+ORD-1223,2022-03-14,2022-03-17,CUST-685,Corporate,United States,Underwoodview,Alabama,East,PROD-3109,Technology,Accessories,Artist Accessories,1824.25,Mar,2022
+ORD-1224,2022-09-04,2022-09-06,CUST-339,Corporate,United States,Salaschester,Kansas,Central,PROD-8133,Technology,Machines,Nearly Machines,963.04,Sep,2022
+ORD-1225,2022-05-20,2022-05-25,CUST-133,Consumer,United States,Lake Meganshire,Vermont,West,PROD-4725,Office Supplies,Binders,Produce Binders,1225.83,May,2022
+ORD-1226,2020-12-01,2020-12-04,CUST-167,Corporate,United States,Richardschester,Hawaii,South,PROD-1425,Office Supplies,Storage,Society Storage,1696.87,Dec,2020
+ORD-1227,2022-08-19,2022-08-20,CUST-792,Corporate,United States,Johnfurt,Pennsylvania,East,PROD-5450,Office Supplies,Paper,They Paper,870.61,Aug,2022
+ORD-1228,2020-01-02,2020-01-04,CUST-832,Home Office,United States,West Jonathan,Rhode Island,Central,PROD-7003,Furniture,Chairs,Special Chairs,293.59,Jan,2020
+ORD-1229,2020-09-15,2020-09-20,CUST-315,Consumer,United States,West Jeremyside,Arizona,East,PROD-1784,Office Supplies,Binders,Herself Binders,237.28,Sep,2020
+ORD-1230,2021-05-15,2021-05-17,CUST-130,Corporate,United States,Bautistaside,Ohio,Central,PROD-2638,Office Supplies,Storage,During Storage,1620.86,May,2021
+ORD-1231,2021-04-05,2021-04-10,CUST-169,Consumer,United States,Paigestad,West Virginia,Central,PROD-9342,Office Supplies,Paper,Pay Paper,340.87,Apr,2021
+ORD-1232,2021-09-11,2021-09-12,CUST-691,Home Office,United States,Scottmouth,Kentucky,West,PROD-9634,Furniture,Tables,Significant Tables,1134.3,Sep,2021
+ORD-1233,2020-08-10,2020-08-11,CUST-932,Consumer,United States,South Julia,Nebraska,South,PROD-3333,Technology,Accessories,Three Accessories,360.86,Aug,2020
+ORD-1234,2022-05-04,2022-05-05,CUST-423,Home Office,United States,East Stephanie,Montana,South,PROD-7806,Furniture,Tables,Local Tables,372.9,May,2022
+ORD-1235,2022-06-07,2022-06-09,CUST-617,Home Office,United States,New Alexisville,Washington,East,PROD-6010,Technology,Phones,Against Phones,175.87,Jun,2022
+ORD-1236,2022-08-25,2022-08-26,CUST-848,Consumer,United States,Marshallland,New York,West,PROD-1719,Technology,Accessories,Key Accessories,465.73,Aug,2022
+ORD-1237,2020-09-16,2020-09-18,CUST-102,Consumer,United States,Staceyville,Virginia,South,PROD-7653,Technology,Accessories,Congress Accessories,1957.16,Sep,2020
+ORD-1238,2020-12-28,2021-01-02,CUST-934,Consumer,United States,East Kellimouth,Alabama,Central,PROD-7291,Technology,Accessories,Occur Accessories,898.09,Dec,2020
+ORD-1239,2020-02-02,2020-02-03,CUST-587,Consumer,United States,Michaelbury,Virginia,Central,PROD-4578,Technology,Phones,Case Phones,1146.97,Feb,2020
+ORD-1240,2020-10-16,2020-10-18,CUST-728,Home Office,United States,Kyleland,Nebraska,West,PROD-8786,Technology,Accessories,Power Accessories,1487.4,Oct,2020
+ORD-1241,2022-01-31,2022-02-05,CUST-602,Home Office,United States,Troymouth,Tennessee,East,PROD-4057,Technology,Accessories,Thing Accessories,408.25,Jan,2022
+ORD-1242,2022-04-20,2022-04-21,CUST-590,Consumer,United States,West Annette,Nebraska,South,PROD-2465,Office Supplies,Paper,Thing Paper,352.68,Apr,2022
+ORD-1243,2021-07-31,2021-08-05,CUST-644,Home Office,United States,Davidberg,Illinois,Central,PROD-8812,Office Supplies,Paper,As Paper,38.22,Jul,2021
+ORD-1244,2022-01-12,2022-01-15,CUST-372,Consumer,United States,South Anna,North Carolina,West,PROD-3089,Furniture,Bookcases,Dark Bookcases,131.26,Jan,2022
+ORD-1245,2022-06-09,2022-06-10,CUST-491,Corporate,United States,Jameston,California,West,PROD-7490,Furniture,Bookcases,Protect Bookcases,1709.12,Jun,2022
+ORD-1246,2021-03-04,2021-03-08,CUST-445,Corporate,United States,Riosview,Oregon,West,PROD-6671,Technology,Accessories,Program Accessories,1105.3,Mar,2021
+ORD-1247,2022-09-09,2022-09-13,CUST-244,Corporate,United States,Kathystad,Virginia,South,PROD-9392,Furniture,Bookcases,Off Bookcases,1649.84,Sep,2022
+ORD-1248,2021-07-04,2021-07-08,CUST-502,Corporate,United States,Johnhaven,Kansas,Central,PROD-4763,Office Supplies,Binders,Skill Binders,1875.25,Jul,2021
+ORD-1249,2021-02-06,2021-02-07,CUST-534,Consumer,United States,Gregoryhaven,West Virginia,Central,PROD-2658,Technology,Machines,Hotel Machines,1235.19,Feb,2021
+ORD-1250,2021-03-22,2021-03-26,CUST-916,Home Office,United States,Kimfort,Georgia,Central,PROD-9029,Technology,Machines,Worry Machines,1412.26,Mar,2021
+ORD-1251,2021-02-15,2021-02-18,CUST-811,Corporate,United States,East Ashleyshire,Georgia,Central,PROD-7060,Office Supplies,Paper,Yet Paper,1019.55,Feb,2021
+ORD-1252,2020-04-22,2020-04-24,CUST-133,Home Office,United States,Hicksview,Maryland,South,PROD-9166,Technology,Accessories,Speech Accessories,1639.98,Apr,2020
+ORD-1253,2021-01-22,2021-01-26,CUST-975,Consumer,United States,New Willie,New Jersey,South,PROD-6742,Furniture,Bookcases,Customer Bookcases,1639.9,Jan,2021
+ORD-1254,2020-05-19,2020-05-22,CUST-446,Consumer,United States,Popeport,Indiana,West,PROD-1594,Office Supplies,Storage,Argue Storage,497.79,May,2020
+ORD-1255,2022-08-09,2022-08-11,CUST-823,Home Office,United States,Petersontown,North Dakota,West,PROD-3433,Furniture,Tables,Energy Tables,263.01,Aug,2022
+ORD-1256,2022-01-28,2022-01-29,CUST-965,Corporate,United States,Martinberg,Connecticut,Central,PROD-9553,Office Supplies,Paper,Property Paper,1712.76,Jan,2022
+ORD-1257,2022-04-11,2022-04-12,CUST-740,Corporate,United States,Greerport,North Carolina,Central,PROD-9085,Technology,Accessories,Fish Accessories,763.94,Apr,2022
+ORD-1258,2022-01-03,2022-01-04,CUST-837,Home Office,United States,Deannamouth,North Carolina,East,PROD-5249,Technology,Accessories,Top Accessories,1914.92,Jan,2022
+ORD-1259,2022-06-26,2022-07-01,CUST-419,Home Office,United States,Brianland,Hawaii,West,PROD-2900,Furniture,Chairs,Glass Chairs,1886.52,Jun,2022
+ORD-1260,2021-09-18,2021-09-22,CUST-517,Home Office,United States,East Angela,New York,South,PROD-7124,Technology,Accessories,List Accessories,937.46,Sep,2021
+ORD-1261,2020-02-02,2020-02-06,CUST-859,Consumer,United States,Wardberg,Delaware,East,PROD-2965,Technology,Phones,Other Phones,810.59,Feb,2020
+ORD-1262,2021-04-18,2021-04-23,CUST-225,Corporate,United States,South Crystal,Colorado,South,PROD-9232,Technology,Accessories,Benefit Accessories,426.18,Apr,2021
+ORD-1263,2021-06-04,2021-06-08,CUST-618,Consumer,United States,Mckayborough,Illinois,West,PROD-1364,Technology,Accessories,Over Accessories,1396.13,Jun,2021
+ORD-1264,2020-04-21,2020-04-23,CUST-491,Consumer,United States,Donaldside,North Dakota,East,PROD-7691,Technology,Machines,Region Machines,1703.76,Apr,2020
+ORD-1265,2022-03-14,2022-03-16,CUST-708,Consumer,United States,Port Lisamouth,Michigan,East,PROD-8868,Technology,Phones,Organization Phones,137.7,Mar,2022
+ORD-1266,2021-11-03,2021-11-07,CUST-257,Corporate,United States,Raybury,Arkansas,South,PROD-8581,Office Supplies,Storage,Individual Storage,1140.1,Nov,2021
+ORD-1267,2022-02-24,2022-03-01,CUST-507,Corporate,United States,Bensonstad,Pennsylvania,Central,PROD-4993,Furniture,Tables,Call Tables,1299.74,Feb,2022
+ORD-1268,2020-11-03,2020-11-05,CUST-730,Home Office,United States,Schwartzfurt,Colorado,East,PROD-6776,Furniture,Tables,Give Tables,1055.25,Nov,2020
+ORD-1269,2022-08-12,2022-08-15,CUST-287,Corporate,United States,Garciaton,Alaska,West,PROD-5219,Office Supplies,Binders,Say Binders,49.85,Aug,2022
+ORD-1270,2021-11-23,2021-11-28,CUST-163,Home Office,United States,South Phillip,Kansas,Central,PROD-9306,Office Supplies,Storage,Him Storage,1574.75,Nov,2021
+ORD-1271,2020-03-14,2020-03-15,CUST-754,Corporate,United States,Abigailborough,North Dakota,East,PROD-9220,Technology,Machines,Floor Machines,1279.69,Mar,2020
+ORD-1272,2022-03-29,2022-03-31,CUST-639,Home Office,United States,Lynchville,Washington,South,PROD-1481,Technology,Machines,Important Machines,1550.05,Mar,2022
+ORD-1273,2020-03-20,2020-03-24,CUST-206,Home Office,United States,South Emilychester,Maine,East,PROD-3477,Furniture,Chairs,Prove Chairs,1453.25,Mar,2020
+ORD-1274,2021-06-02,2021-06-05,CUST-981,Home Office,United States,Shaneburgh,Kansas,South,PROD-5347,Furniture,Tables,Center Tables,1561.02,Jun,2021
+ORD-1275,2021-07-21,2021-07-25,CUST-438,Corporate,United States,Olsonfort,Connecticut,Central,PROD-6726,Furniture,Tables,Tv Tables,1740,Jul,2021
+ORD-1276,2022-08-22,2022-08-25,CUST-544,Home Office,United States,Kathleentown,Louisiana,South,PROD-9085,Furniture,Tables,Least Tables,1906.97,Aug,2022
+ORD-1277,2020-11-20,2020-11-23,CUST-846,Corporate,United States,Banksside,Wyoming,West,PROD-7669,Technology,Phones,Person Phones,532.88,Nov,2020
+ORD-1278,2022-03-31,2022-04-04,CUST-541,Home Office,United States,Belindaside,Nebraska,West,PROD-6362,Furniture,Chairs,Pull Chairs,1522.99,Mar,2022
+ORD-1279,2021-08-13,2021-08-15,CUST-648,Home Office,United States,Stephenfurt,South Carolina,West,PROD-1972,Furniture,Bookcases,The Bookcases,1265.91,Aug,2021
+ORD-1280,2022-02-02,2022-02-04,CUST-550,Home Office,United States,Lake Josephville,South Dakota,East,PROD-9893,Office Supplies,Binders,Place Binders,1555.6,Feb,2022
+ORD-1281,2021-07-20,2021-07-23,CUST-452,Home Office,United States,West Elizabethstad,West Virginia,South,PROD-9428,Technology,Machines,Model Machines,1883.4,Jul,2021
+ORD-1282,2020-02-11,2020-02-16,CUST-452,Corporate,United States,Heidishire,Louisiana,South,PROD-3764,Furniture,Bookcases,Above Bookcases,1215.57,Feb,2020
+ORD-1283,2021-05-17,2021-05-22,CUST-675,Consumer,United States,Hebertview,Colorado,South,PROD-3043,Office Supplies,Binders,Course Binders,1221.44,May,2021
+ORD-1284,2022-05-24,2022-05-26,CUST-218,Home Office,United States,West Maryside,Tennessee,Central,PROD-5134,Technology,Accessories,Compare Accessories,706.49,May,2022
+ORD-1285,2021-10-27,2021-11-01,CUST-300,Corporate,United States,Davilaland,Nevada,Central,PROD-3307,Technology,Machines,Owner Machines,1672.89,Oct,2021
+ORD-1286,2022-07-01,2022-07-06,CUST-925,Corporate,United States,Rossborough,Tennessee,Central,PROD-7353,Furniture,Chairs,Possible Chairs,1960.13,Jul,2022
+ORD-1287,2020-11-28,2020-12-01,CUST-782,Home Office,United States,South James,Iowa,West,PROD-2912,Furniture,Tables,About Tables,275.59,Nov,2020
+ORD-1288,2022-04-04,2022-04-08,CUST-626,Home Office,United States,Smithview,Kansas,East,PROD-6582,Office Supplies,Binders,Choice Binders,243.34,Apr,2022
+ORD-1289,2022-04-24,2022-04-26,CUST-271,Consumer,United States,North Johnnymouth,Massachusetts,South,PROD-4662,Technology,Accessories,Language Accessories,1587.76,Apr,2022
+ORD-1290,2020-11-01,2020-11-02,CUST-824,Corporate,United States,East Terri,Louisiana,East,PROD-9995,Office Supplies,Storage,Program Storage,1870.5,Nov,2020
+ORD-1291,2020-09-19,2020-09-21,CUST-474,Consumer,United States,South Belindashire,Kentucky,West,PROD-8744,Furniture,Tables,Beat Tables,1375.78,Sep,2020
+ORD-1292,2021-05-05,2021-05-09,CUST-687,Consumer,United States,Kevinbury,Illinois,East,PROD-6489,Office Supplies,Paper,Begin Paper,1009.06,May,2021
+ORD-1293,2021-08-24,2021-08-27,CUST-593,Home Office,United States,Taylorside,Michigan,East,PROD-7722,Office Supplies,Paper,Police Paper,1769.85,Aug,2021
+ORD-1294,2021-10-06,2021-10-08,CUST-192,Corporate,United States,Woodsberg,Illinois,East,PROD-9700,Furniture,Tables,Our Tables,1235.82,Oct,2021
+ORD-1295,2022-03-11,2022-03-13,CUST-354,Corporate,United States,Jenniferville,Illinois,East,PROD-7042,Technology,Machines,Including Machines,241.66,Mar,2022
+ORD-1296,2020-07-29,2020-07-30,CUST-221,Consumer,United States,Sabrinaview,Iowa,South,PROD-7591,Technology,Phones,Attorney Phones,1031.87,Jul,2020
+ORD-1297,2020-05-19,2020-05-22,CUST-257,Consumer,United States,North Juliefort,California,Central,PROD-1500,Furniture,Tables,Performance Tables,277.49,May,2020
+ORD-1298,2020-04-19,2020-04-20,CUST-783,Home Office,United States,Westmouth,Pennsylvania,East,PROD-2501,Office Supplies,Paper,Thing Paper,1004.97,Apr,2020
+ORD-1299,2021-11-17,2021-11-18,CUST-688,Corporate,United States,West Brendaton,Texas,West,PROD-9191,Office Supplies,Binders,Water Binders,1033.85,Nov,2021
+ORD-1300,2020-06-05,2020-06-08,CUST-902,Home Office,United States,Erinfurt,Tennessee,South,PROD-7380,Furniture,Bookcases,Science Bookcases,708.81,Jun,2020
+ORD-1301,2022-01-21,2022-01-25,CUST-251,Corporate,United States,Hoodfort,Minnesota,South,PROD-3839,Office Supplies,Binders,Draw Binders,38.31,Jan,2022
+ORD-1302,2021-10-26,2021-10-31,CUST-492,Corporate,United States,Newmanbury,Rhode Island,South,PROD-7523,Technology,Accessories,Out Accessories,1011.81,Oct,2021
+ORD-1303,2022-03-06,2022-03-11,CUST-500,Consumer,United States,New Makaylahaven,Tennessee,West,PROD-2841,Office Supplies,Storage,Ball Storage,452.13,Mar,2022
+ORD-1304,2022-05-14,2022-05-15,CUST-224,Corporate,United States,Port Heathershire,Utah,Central,PROD-2528,Technology,Accessories,Between Accessories,283.32,May,2022
+ORD-1305,2020-03-18,2020-03-23,CUST-175,Home Office,United States,Julieport,Tennessee,Central,PROD-7793,Technology,Phones,Professor Phones,1745.61,Mar,2020
+ORD-1306,2021-02-04,2021-02-05,CUST-842,Home Office,United States,East Julie,Ohio,East,PROD-4154,Furniture,Chairs,Other Chairs,612.86,Feb,2021
+ORD-1307,2022-01-02,2022-01-06,CUST-505,Home Office,United States,East Matthew,Wisconsin,Central,PROD-5394,Office Supplies,Paper,Cost Paper,1920.56,Jan,2022
+ORD-1308,2020-09-03,2020-09-07,CUST-951,Corporate,United States,Ashleyview,Indiana,East,PROD-7183,Office Supplies,Binders,Bag Binders,703.39,Sep,2020
+ORD-1309,2020-09-01,2020-09-06,CUST-503,Corporate,United States,Port Williamberg,Maryland,East,PROD-1064,Furniture,Chairs,Up Chairs,208.65,Sep,2020
+ORD-1310,2021-09-25,2021-09-27,CUST-606,Corporate,United States,Fredericktown,Washington,West,PROD-8556,Technology,Machines,Nice Machines,135.72,Sep,2021
+ORD-1311,2020-09-04,2020-09-05,CUST-824,Corporate,United States,West Andrew,Wisconsin,West,PROD-8447,Furniture,Tables,Rate Tables,459.47,Sep,2020
+ORD-1312,2021-01-12,2021-01-16,CUST-759,Consumer,United States,Lake Deanview,Georgia,East,PROD-8246,Technology,Machines,Use Machines,257.06,Jan,2021
+ORD-1313,2021-10-13,2021-10-18,CUST-873,Consumer,United States,Castroshire,Wyoming,South,PROD-1685,Furniture,Tables,Every Tables,913.08,Oct,2021
+ORD-1314,2020-12-19,2020-12-20,CUST-262,Consumer,United States,East Omarland,New Mexico,South,PROD-8477,Furniture,Tables,Social Tables,1996.35,Dec,2020
+ORD-1315,2022-03-08,2022-03-13,CUST-105,Consumer,United States,Jacksonshire,Kansas,South,PROD-9652,Office Supplies,Binders,Administration Binders,1730.22,Mar,2022
+ORD-1316,2022-04-01,2022-04-03,CUST-403,Corporate,United States,Jasmineburgh,Nevada,West,PROD-4497,Technology,Machines,Player Machines,1932.51,Apr,2022
+ORD-1317,2021-10-06,2021-10-07,CUST-280,Home Office,United States,East Rebekahbury,Pennsylvania,Central,PROD-2577,Technology,Machines,Another Machines,1538.33,Oct,2021
+ORD-1318,2021-06-21,2021-06-25,CUST-741,Home Office,United States,New Andrewland,Idaho,Central,PROD-8011,Furniture,Bookcases,Government Bookcases,1953.46,Jun,2021
+ORD-1319,2020-08-01,2020-08-04,CUST-401,Home Office,United States,New Jesseshire,Tennessee,Central,PROD-3791,Technology,Phones,Boy Phones,1715.91,Aug,2020
+ORD-1320,2021-08-13,2021-08-16,CUST-458,Consumer,United States,Leblancport,South Carolina,West,PROD-5751,Technology,Machines,These Machines,328.2,Aug,2021
+ORD-1321,2021-07-07,2021-07-10,CUST-282,Home Office,United States,Josephside,Wyoming,South,PROD-8483,Furniture,Tables,Eat Tables,18.01,Jul,2021
+ORD-1322,2022-08-02,2022-08-06,CUST-136,Consumer,United States,Samanthaport,Wyoming,South,PROD-6189,Technology,Accessories,Change Accessories,1491.23,Aug,2022
+ORD-1323,2022-04-15,2022-04-17,CUST-140,Corporate,United States,East Matthewburgh,Oklahoma,Central,PROD-6499,Technology,Machines,Leave Machines,742.54,Apr,2022
+ORD-1324,2021-02-12,2021-02-16,CUST-212,Home Office,United States,Erikberg,Idaho,West,PROD-6291,Furniture,Chairs,Service Chairs,574.24,Feb,2021
+ORD-1325,2021-11-01,2021-11-06,CUST-815,Home Office,United States,New Christianbury,Montana,East,PROD-8221,Office Supplies,Binders,Concern Binders,1774.52,Nov,2021
+ORD-1326,2021-05-12,2021-05-13,CUST-914,Home Office,United States,Lisaside,Connecticut,East,PROD-5984,Office Supplies,Paper,Last Paper,714.16,May,2021
+ORD-1327,2021-08-28,2021-08-30,CUST-939,Home Office,United States,New Derekmouth,Alabama,Central,PROD-8607,Furniture,Bookcases,Research Bookcases,1184.96,Aug,2021
+ORD-1328,2020-04-28,2020-04-30,CUST-526,Home Office,United States,East Sandra,Tennessee,East,PROD-9563,Furniture,Chairs,While Chairs,312.16,Apr,2020
+ORD-1329,2020-09-21,2020-09-26,CUST-111,Consumer,United States,West Timothyton,Illinois,West,PROD-8084,Office Supplies,Binders,Color Binders,1770.37,Sep,2020
+ORD-1330,2021-08-13,2021-08-17,CUST-122,Consumer,United States,Richardstad,Alaska,East,PROD-3837,Technology,Phones,Second Phones,440.57,Aug,2021
+ORD-1331,2021-09-21,2021-09-24,CUST-416,Corporate,United States,Lake Todd,Arkansas,Central,PROD-5108,Furniture,Bookcases,Sister Bookcases,1946.02,Sep,2021
+ORD-1332,2021-10-28,2021-10-30,CUST-543,Corporate,United States,West Eddieland,Illinois,West,PROD-8989,Technology,Accessories,Ahead Accessories,125.67,Oct,2021
+ORD-1333,2022-05-11,2022-05-16,CUST-297,Consumer,United States,Martintown,Ohio,Central,PROD-2303,Technology,Accessories,Check Accessories,664.23,May,2022
+ORD-1334,2022-03-16,2022-03-19,CUST-631,Home Office,United States,Lake Tina,Connecticut,South,PROD-3971,Office Supplies,Storage,Charge Storage,96.06,Mar,2022
+ORD-1335,2022-02-14,2022-02-19,CUST-992,Consumer,United States,Johnsonburgh,Tennessee,South,PROD-3102,Technology,Machines,Away Machines,1240.51,Feb,2022
+ORD-1336,2020-11-13,2020-11-15,CUST-521,Consumer,United States,Valerieside,Alaska,West,PROD-9622,Office Supplies,Storage,Minute Storage,937.69,Nov,2020
+ORD-1337,2020-08-01,2020-08-02,CUST-976,Home Office,United States,Victorfort,Maryland,West,PROD-3284,Office Supplies,Storage,Good Storage,542.28,Aug,2020
+ORD-1338,2022-01-17,2022-01-19,CUST-479,Corporate,United States,Danashire,Texas,Central,PROD-8785,Office Supplies,Binders,Attorney Binders,1656.72,Jan,2022
+ORD-1339,2020-04-25,2020-04-26,CUST-573,Home Office,United States,East Ginastad,Missouri,West,PROD-3306,Technology,Machines,Size Machines,1723.67,Apr,2020
+ORD-1340,2022-06-05,2022-06-07,CUST-666,Corporate,United States,Hancockville,Maine,Central,PROD-6908,Office Supplies,Paper,Late Paper,1318.65,Jun,2022
+ORD-1341,2022-08-07,2022-08-10,CUST-133,Consumer,United States,Lake Daniel,Delaware,East,PROD-1094,Furniture,Chairs,Federal Chairs,1631.77,Aug,2022
+ORD-1342,2021-11-15,2021-11-17,CUST-765,Home Office,United States,West Isaacville,Rhode Island,East,PROD-1872,Technology,Machines,Law Machines,994.11,Nov,2021
+ORD-1343,2020-03-15,2020-03-19,CUST-627,Home Office,United States,New Cassidytown,New York,East,PROD-1412,Office Supplies,Storage,Quality Storage,1284.29,Mar,2020
+ORD-1344,2022-07-24,2022-07-27,CUST-570,Consumer,United States,Millerberg,Missouri,Central,PROD-4426,Furniture,Bookcases,Growth Bookcases,1762.24,Jul,2022
+ORD-1345,2021-03-24,2021-03-25,CUST-337,Consumer,United States,Cohenstad,Iowa,East,PROD-4009,Office Supplies,Binders,Break Binders,586.88,Mar,2021
+ORD-1346,2022-08-09,2022-08-11,CUST-475,Home Office,United States,Ashleyburgh,Texas,West,PROD-6865,Furniture,Bookcases,Capital Bookcases,1763.95,Aug,2022
+ORD-1347,2021-11-17,2021-11-19,CUST-574,Consumer,United States,Jasonhaven,Florida,East,PROD-8957,Office Supplies,Storage,Would Storage,1762.67,Nov,2021
+ORD-1348,2021-06-30,2021-07-02,CUST-787,Corporate,United States,South Megantown,Oregon,East,PROD-1589,Office Supplies,Storage,Break Storage,954.49,Jun,2021
+ORD-1349,2022-05-04,2022-05-06,CUST-994,Corporate,United States,Sandersberg,Texas,South,PROD-4377,Technology,Accessories,Wife Accessories,1933.5,May,2022
+ORD-1350,2021-04-18,2021-04-20,CUST-662,Home Office,United States,Nicholasport,Florida,South,PROD-5036,Technology,Phones,Research Phones,1042.12,Apr,2021
+ORD-1351,2021-02-21,2021-02-23,CUST-262,Consumer,United States,Kellyburgh,Washington,South,PROD-2249,Office Supplies,Binders,Ball Binders,1900.3,Feb,2021
+ORD-1352,2021-02-09,2021-02-13,CUST-577,Home Office,United States,Kellystad,Massachusetts,East,PROD-4988,Office Supplies,Binders,Recent Binders,1713.66,Feb,2021
+ORD-1353,2021-01-18,2021-01-19,CUST-832,Corporate,United States,Tannermouth,Arizona,Central,PROD-1791,Furniture,Tables,Brother Tables,1382.91,Jan,2021
+ORD-1354,2021-11-25,2021-11-28,CUST-351,Home Office,United States,Port Rachelchester,New York,South,PROD-1975,Technology,Phones,Story Phones,583.85,Nov,2021
+ORD-1355,2022-04-17,2022-04-18,CUST-644,Corporate,United States,Port Michelle,Maine,Central,PROD-4725,Furniture,Bookcases,At Bookcases,968.76,Apr,2022
+ORD-1356,2020-06-03,2020-06-04,CUST-787,Corporate,United States,East Heather,Alaska,South,PROD-2239,Office Supplies,Binders,Trouble Binders,477.93,Jun,2020
+ORD-1357,2020-05-09,2020-05-11,CUST-135,Corporate,United States,Stephenfurt,Montana,South,PROD-5023,Technology,Machines,Our Machines,1874.92,May,2020
+ORD-1358,2021-03-24,2021-03-27,CUST-359,Corporate,United States,Hendersonmouth,New York,South,PROD-2427,Office Supplies,Binders,Accept Binders,841.07,Mar,2021
+ORD-1359,2021-08-24,2021-08-29,CUST-798,Consumer,United States,Briantown,Virginia,West,PROD-3527,Office Supplies,Paper,Public Paper,665.94,Aug,2021
+ORD-1360,2020-02-01,2020-02-05,CUST-532,Corporate,United States,Lake Victoriaview,Pennsylvania,South,PROD-9152,Technology,Accessories,Growth Accessories,1625.03,Feb,2020
+ORD-1361,2020-05-16,2020-05-17,CUST-319,Corporate,United States,Lake Jennifertown,Indiana,Central,PROD-2811,Furniture,Tables,Item Tables,1965.04,May,2020
+ORD-1362,2020-12-20,2020-12-24,CUST-866,Home Office,United States,Lauriefurt,Iowa,South,PROD-9675,Office Supplies,Binders,Community Binders,214.88,Dec,2020
+ORD-1363,2022-03-30,2022-04-04,CUST-459,Corporate,United States,Julieport,Alaska,West,PROD-5193,Technology,Machines,Foot Machines,227.78,Mar,2022
+ORD-1364,2022-04-09,2022-04-12,CUST-925,Consumer,United States,Richardborough,Florida,East,PROD-7192,Furniture,Bookcases,Live Bookcases,1039.71,Apr,2022
+ORD-1365,2020-09-18,2020-09-19,CUST-263,Consumer,United States,Craigfort,Minnesota,West,PROD-2553,Furniture,Tables,Successful Tables,1604.2,Sep,2020
+ORD-1366,2022-06-28,2022-06-29,CUST-333,Corporate,United States,South Benjaminport,Alaska,Central,PROD-2952,Technology,Accessories,Much Accessories,69.11,Jun,2022
+ORD-1367,2021-12-29,2021-12-30,CUST-685,Corporate,United States,Rodriguezmouth,Washington,West,PROD-8265,Office Supplies,Storage,All Storage,40.44,Dec,2021
+ORD-1368,2020-10-25,2020-10-26,CUST-338,Home Office,United States,Kristashire,Georgia,Central,PROD-9778,Technology,Accessories,Central Accessories,553.76,Oct,2020
+ORD-1369,2020-09-29,2020-10-04,CUST-297,Home Office,United States,Parkerfort,Maryland,East,PROD-6869,Technology,Accessories,New Accessories,1540.37,Sep,2020
+ORD-1370,2021-12-07,2021-12-10,CUST-997,Consumer,United States,New Stephaniemouth,Hawaii,West,PROD-7210,Office Supplies,Paper,Range Paper,1717.7,Dec,2021
+ORD-1371,2022-09-08,2022-09-13,CUST-717,Home Office,United States,New Josephhaven,Connecticut,South,PROD-4566,Office Supplies,Binders,Pass Binders,1929.14,Sep,2022
+ORD-1372,2022-09-21,2022-09-23,CUST-610,Corporate,United States,East Dianaton,Idaho,South,PROD-4619,Technology,Accessories,Kid Accessories,1857.54,Sep,2022
+ORD-1373,2020-10-25,2020-10-26,CUST-729,Corporate,United States,Michaelfurt,Tennessee,East,PROD-3422,Office Supplies,Binders,Interest Binders,312.81,Oct,2020
+ORD-1374,2022-02-17,2022-02-19,CUST-878,Consumer,United States,North Angelashire,Virginia,West,PROD-7791,Technology,Machines,Room Machines,1509.61,Feb,2022
+ORD-1375,2022-07-14,2022-07-16,CUST-208,Home Office,United States,New Kristina,Washington,West,PROD-2539,Furniture,Tables,Everyone Tables,1399.05,Jul,2022
+ORD-1376,2020-09-13,2020-09-14,CUST-102,Consumer,United States,Sonyaton,Colorado,Central,PROD-6788,Furniture,Tables,Economic Tables,1329.07,Sep,2020
+ORD-1377,2021-09-30,2021-10-04,CUST-327,Consumer,United States,West Marisa,North Carolina,East,PROD-7823,Furniture,Tables,Place Tables,1152.03,Sep,2021
+ORD-1378,2020-08-31,2020-09-02,CUST-518,Corporate,United States,Davidhaven,Nebraska,South,PROD-2410,Furniture,Tables,Though Tables,782.23,Aug,2020
+ORD-1379,2022-04-18,2022-04-19,CUST-111,Corporate,United States,North Denise,North Carolina,East,PROD-4040,Technology,Machines,Author Machines,436.18,Apr,2022
+ORD-1380,2020-10-11,2020-10-13,CUST-376,Home Office,United States,Luceroland,Kansas,East,PROD-3542,Office Supplies,Binders,Forward Binders,1357.07,Oct,2020
+ORD-1381,2020-02-23,2020-02-24,CUST-364,Consumer,United States,East Deborahchester,Kansas,West,PROD-9456,Technology,Machines,Man Machines,1653.87,Feb,2020
+ORD-1382,2021-01-21,2021-01-26,CUST-563,Corporate,United States,Port Yolanda,Wyoming,West,PROD-2746,Furniture,Tables,Art Tables,852.4,Jan,2021
+ORD-1383,2021-09-05,2021-09-08,CUST-802,Consumer,United States,Johnsonburgh,Rhode Island,Central,PROD-7494,Technology,Machines,High Machines,1322.96,Sep,2021
+ORD-1384,2022-04-21,2022-04-26,CUST-314,Consumer,United States,Jenniferville,Nebraska,Central,PROD-9835,Furniture,Bookcases,Pretty Bookcases,86.2,Apr,2022
+ORD-1385,2020-02-03,2020-02-07,CUST-892,Home Office,United States,North Susan,Delaware,Central,PROD-5982,Office Supplies,Paper,Soon Paper,264.38,Feb,2020
+ORD-1386,2020-07-23,2020-07-24,CUST-715,Consumer,United States,North Jamesport,Utah,South,PROD-8045,Furniture,Chairs,How Chairs,1473.6,Jul,2020
+ORD-1387,2020-12-03,2020-12-08,CUST-130,Consumer,United States,Gregmouth,New Jersey,South,PROD-9614,Technology,Phones,Stay Phones,1469.4,Dec,2020
+ORD-1388,2022-07-13,2022-07-14,CUST-405,Home Office,United States,East Julie,Wisconsin,Central,PROD-4722,Technology,Accessories,Drive Accessories,1593.37,Jul,2022
+ORD-1389,2021-11-16,2021-11-21,CUST-921,Home Office,United States,Holmesview,Maryland,East,PROD-8405,Technology,Machines,Free Machines,1261.42,Nov,2021
+ORD-1390,2020-11-30,2020-12-02,CUST-182,Consumer,United States,East Alice,Arizona,West,PROD-3158,Office Supplies,Paper,Card Paper,1588.37,Nov,2020
+ORD-1391,2022-09-17,2022-09-22,CUST-294,Corporate,United States,North Austin,Oklahoma,East,PROD-1191,Office Supplies,Binders,Few Binders,1316.68,Sep,2022
+ORD-1392,2020-10-21,2020-10-25,CUST-433,Home Office,United States,Lake Eugene,Nebraska,West,PROD-7207,Furniture,Chairs,Ability Chairs,68.48,Oct,2020
+ORD-1393,2022-01-25,2022-01-30,CUST-954,Home Office,United States,Wendyville,Tennessee,Central,PROD-6752,Technology,Accessories,Wife Accessories,427.89,Jan,2022
+ORD-1394,2021-03-07,2021-03-10,CUST-260,Consumer,United States,East Brittany,Idaho,South,PROD-3756,Office Supplies,Binders,Security Binders,1008.38,Mar,2021
+ORD-1395,2020-02-19,2020-02-21,CUST-724,Corporate,United States,Bryantstad,Indiana,South,PROD-2792,Office Supplies,Binders,Agreement Binders,596.44,Feb,2020
+ORD-1396,2022-04-20,2022-04-21,CUST-775,Home Office,United States,North Michael,Minnesota,South,PROD-1288,Furniture,Bookcases,Rise Bookcases,1449.69,Apr,2022
+ORD-1397,2021-12-07,2021-12-10,CUST-678,Home Office,United States,Bartonshire,Arkansas,East,PROD-5339,Technology,Phones,Happen Phones,1018.12,Dec,2021
+ORD-1398,2020-03-02,2020-03-05,CUST-550,Consumer,United States,South Karenstad,Massachusetts,West,PROD-7732,Office Supplies,Paper,Experience Paper,1815.91,Mar,2020
+ORD-1399,2020-09-24,2020-09-26,CUST-379,Corporate,United States,West Timothyshire,Maryland,East,PROD-7528,Technology,Phones,Tree Phones,983.65,Sep,2020
+ORD-1400,2020-09-20,2020-09-23,CUST-926,Corporate,United States,West Robert,Kansas,West,PROD-4300,Furniture,Tables,Southern Tables,813.64,Sep,2020
+ORD-1401,2021-07-05,2021-07-10,CUST-545,Home Office,United States,East Jason,Texas,West,PROD-7186,Furniture,Bookcases,Field Bookcases,163.06,Jul,2021
+ORD-1402,2020-07-20,2020-07-22,CUST-435,Home Office,United States,North Kimberlyshire,Arizona,Central,PROD-5167,Furniture,Chairs,Population Chairs,979.55,Jul,2020
+ORD-1403,2021-09-16,2021-09-17,CUST-642,Corporate,United States,Antoniostad,New Mexico,South,PROD-2260,Furniture,Tables,Cut Tables,302.89,Sep,2021
+ORD-1404,2021-09-09,2021-09-11,CUST-130,Corporate,United States,Santosfurt,Massachusetts,Central,PROD-3031,Office Supplies,Storage,Strong Storage,1097.4,Sep,2021
+ORD-1405,2022-02-28,2022-03-01,CUST-570,Consumer,United States,Baileymouth,Washington,West,PROD-4874,Technology,Accessories,Interest Accessories,508.4,Feb,2022
+ORD-1406,2020-03-05,2020-03-08,CUST-309,Consumer,United States,Donnabury,Vermont,East,PROD-5076,Furniture,Bookcases,Open Bookcases,1231.98,Mar,2020
+ORD-1407,2021-10-02,2021-10-07,CUST-326,Home Office,United States,New Rebeccaview,Idaho,East,PROD-7667,Office Supplies,Binders,President Binders,900,Oct,2021
+ORD-1408,2022-01-20,2022-01-24,CUST-588,Corporate,United States,Cherylton,West Virginia,East,PROD-1138,Technology,Phones,Often Phones,979.07,Jan,2022
+ORD-1409,2020-03-06,2020-03-07,CUST-909,Home Office,United States,Nelsonborough,Wisconsin,South,PROD-2187,Technology,Accessories,Republican Accessories,1451.92,Mar,2020
+ORD-1410,2022-01-28,2022-01-31,CUST-141,Corporate,United States,Teresafort,Massachusetts,East,PROD-1472,Technology,Phones,For Phones,977.83,Jan,2022
+ORD-1411,2021-10-18,2021-10-23,CUST-644,Consumer,United States,Port David,Pennsylvania,South,PROD-1795,Technology,Phones,Traditional Phones,315.67,Oct,2021
+ORD-1412,2022-07-18,2022-07-20,CUST-178,Consumer,United States,South Connieton,Rhode Island,East,PROD-5996,Office Supplies,Paper,Social Paper,727.87,Jul,2022
+ORD-1413,2022-04-30,2022-05-02,CUST-346,Corporate,United States,North Nicholaston,Nebraska,East,PROD-4630,Furniture,Chairs,Opportunity Chairs,1195.69,Apr,2022
+ORD-1414,2021-04-22,2021-04-27,CUST-160,Consumer,United States,East Deannaburgh,Kentucky,East,PROD-8542,Office Supplies,Storage,Trip Storage,105.75,Apr,2021
+ORD-1415,2021-12-25,2021-12-26,CUST-834,Corporate,United States,Gonzalezland,Montana,West,PROD-7499,Technology,Machines,Surface Machines,318.54,Dec,2021
+ORD-1416,2022-08-16,2022-08-17,CUST-400,Home Office,United States,Stevenbury,Arkansas,South,PROD-2010,Technology,Accessories,Weight Accessories,1522.96,Aug,2022
+ORD-1417,2020-10-29,2020-10-30,CUST-893,Corporate,United States,South Christopher,North Carolina,South,PROD-2084,Technology,Phones,Front Phones,1012.32,Oct,2020
+ORD-1418,2021-10-05,2021-10-09,CUST-194,Corporate,United States,North Julieborough,Nebraska,Central,PROD-9703,Furniture,Tables,Number Tables,943.38,Oct,2021
+ORD-1419,2020-06-24,2020-06-28,CUST-128,Home Office,United States,North Andreaburgh,Florida,Central,PROD-1375,Office Supplies,Storage,Produce Storage,1806.2,Jun,2020
+ORD-1420,2022-04-19,2022-04-23,CUST-132,Consumer,United States,Michaeltown,Kansas,West,PROD-1789,Furniture,Bookcases,Talk Bookcases,479.07,Apr,2022
+ORD-1421,2022-09-11,2022-09-14,CUST-946,Home Office,United States,South Markborough,North Dakota,East,PROD-7155,Office Supplies,Storage,Realize Storage,1852.34,Sep,2022
+ORD-1422,2021-08-16,2021-08-21,CUST-195,Consumer,United States,Port Kim,Iowa,Central,PROD-3747,Office Supplies,Paper,Big Paper,222.86,Aug,2021
+ORD-1423,2020-09-03,2020-09-08,CUST-189,Corporate,United States,West Robert,Alaska,West,PROD-2340,Office Supplies,Paper,Me Paper,1815.15,Sep,2020
+ORD-1424,2021-10-17,2021-10-20,CUST-431,Consumer,United States,Jorgetown,West Virginia,East,PROD-3279,Office Supplies,Paper,Degree Paper,282.52,Oct,2021
+ORD-1425,2021-05-23,2021-05-25,CUST-828,Corporate,United States,Ashleyshire,Michigan,South,PROD-6166,Office Supplies,Storage,Science Storage,140.63,May,2021
+ORD-1426,2020-04-29,2020-05-02,CUST-828,Home Office,United States,Lake Jim,Louisiana,West,PROD-1233,Technology,Accessories,Up Accessories,1833.42,Apr,2020
+ORD-1427,2020-11-22,2020-11-25,CUST-339,Home Office,United States,Forbesfort,Washington,East,PROD-2073,Furniture,Chairs,Threat Chairs,1313.4,Nov,2020
+ORD-1428,2021-10-06,2021-10-10,CUST-751,Home Office,United States,West Rose,Tennessee,Central,PROD-7960,Technology,Accessories,Character Accessories,1980.21,Oct,2021
+ORD-1429,2020-06-30,2020-07-02,CUST-264,Corporate,United States,Bruceville,Arizona,Central,PROD-7778,Furniture,Chairs,Many Chairs,939.21,Jun,2020
+ORD-1430,2020-02-08,2020-02-10,CUST-736,Corporate,United States,Martinezberg,South Carolina,West,PROD-2291,Furniture,Chairs,Series Chairs,1346.37,Feb,2020
+ORD-1431,2020-05-14,2020-05-18,CUST-534,Corporate,United States,West Connormouth,Arkansas,South,PROD-3233,Office Supplies,Paper,Apply Paper,1996.87,May,2020
+ORD-1432,2020-01-22,2020-01-27,CUST-534,Corporate,United States,East Stephenton,New Hampshire,West,PROD-1502,Office Supplies,Storage,Beyond Storage,1947.64,Jan,2020
+ORD-1433,2021-01-09,2021-01-12,CUST-493,Consumer,United States,South Walterville,Nevada,South,PROD-9260,Technology,Machines,Skill Machines,46.59,Jan,2021
+ORD-1434,2021-05-18,2021-05-20,CUST-188,Consumer,United States,East Andrewmouth,Kansas,West,PROD-1302,Technology,Phones,Into Phones,750.09,May,2021
+ORD-1435,2020-03-21,2020-03-26,CUST-404,Home Office,United States,Elliottberg,Arkansas,West,PROD-6344,Technology,Machines,Politics Machines,862.57,Mar,2020
+ORD-1436,2020-12-28,2020-12-30,CUST-346,Consumer,United States,Currymouth,West Virginia,West,PROD-7761,Technology,Phones,Blood Phones,1583.08,Dec,2020
+ORD-1437,2020-10-03,2020-10-08,CUST-747,Corporate,United States,Stevenhaven,West Virginia,West,PROD-2714,Furniture,Chairs,Than Chairs,1516.41,Oct,2020
+ORD-1438,2021-08-28,2021-08-30,CUST-359,Corporate,United States,South Sarahport,Pennsylvania,South,PROD-3563,Technology,Phones,Show Phones,69.64,Aug,2021
+ORD-1439,2020-09-20,2020-09-22,CUST-858,Corporate,United States,North Dominic,Maryland,Central,PROD-3900,Technology,Phones,Scene Phones,1673.44,Sep,2020
+ORD-1440,2020-01-12,2020-01-15,CUST-141,Consumer,United States,North Jessicafort,Minnesota,Central,PROD-4185,Furniture,Tables,Administration Tables,999.09,Jan,2020
+ORD-1441,2022-03-06,2022-03-10,CUST-910,Consumer,United States,East Scottberg,Oregon,East,PROD-7309,Office Supplies,Storage,Not Storage,660.37,Mar,2022
+ORD-1442,2020-09-27,2020-09-30,CUST-896,Corporate,United States,Gonzaleshaven,California,West,PROD-1018,Furniture,Bookcases,Hope Bookcases,1057.57,Sep,2020
+ORD-1443,2021-10-26,2021-10-27,CUST-533,Corporate,United States,Port Lawrenceland,Indiana,East,PROD-6455,Office Supplies,Storage,Religious Storage,810.74,Oct,2021
+ORD-1444,2020-03-12,2020-03-14,CUST-377,Home Office,United States,Carrieton,Idaho,South,PROD-8897,Technology,Phones,Instead Phones,482.37,Mar,2020
+ORD-1445,2020-09-15,2020-09-17,CUST-595,Consumer,United States,Lake Deannamouth,West Virginia,East,PROD-5810,Technology,Accessories,Wear Accessories,1971.32,Sep,2020
+ORD-1446,2020-10-27,2020-10-30,CUST-858,Consumer,United States,Port Jimmy,Wisconsin,West,PROD-2563,Furniture,Chairs,Project Chairs,1417.88,Oct,2020
+ORD-1447,2022-04-21,2022-04-23,CUST-603,Consumer,United States,New Lisaburgh,Wisconsin,South,PROD-9929,Furniture,Tables,Movie Tables,179.87,Apr,2022
+ORD-1448,2021-08-10,2021-08-14,CUST-314,Consumer,United States,South Edwin,South Carolina,East,PROD-1069,Furniture,Tables,Our Tables,262.73,Aug,2021
+ORD-1449,2021-03-25,2021-03-26,CUST-603,Corporate,United States,New Karla,California,East,PROD-1597,Technology,Machines,Expect Machines,114.02,Mar,2021
+ORD-1450,2022-06-10,2022-06-12,CUST-888,Home Office,United States,Andrewborough,Maine,South,PROD-2565,Office Supplies,Paper,Effect Paper,960.93,Jun,2022
+ORD-1451,2020-07-30,2020-08-01,CUST-685,Home Office,United States,Susanmouth,Kansas,West,PROD-1910,Technology,Accessories,Stock Accessories,719.61,Jul,2020
+ORD-1452,2021-08-25,2021-08-26,CUST-601,Consumer,United States,Philipberg,Kentucky,West,PROD-1340,Furniture,Tables,Imagine Tables,440.22,Aug,2021
+ORD-1453,2020-03-14,2020-03-16,CUST-221,Consumer,United States,Robertmouth,New York,South,PROD-1253,Furniture,Tables,My Tables,1248.33,Mar,2020
+ORD-1454,2022-05-06,2022-05-07,CUST-529,Corporate,United States,New Kellyland,New Mexico,Central,PROD-8146,Furniture,Tables,Much Tables,1471.37,May,2022
+ORD-1455,2021-08-29,2021-09-01,CUST-768,Home Office,United States,Lake Debraville,North Dakota,East,PROD-8807,Technology,Machines,Soon Machines,382.68,Aug,2021
+ORD-1456,2020-02-03,2020-02-04,CUST-529,Corporate,United States,Kingfort,Alabama,Central,PROD-7262,Technology,Machines,Size Machines,382.12,Feb,2020
+ORD-1457,2022-08-28,2022-09-02,CUST-901,Corporate,United States,Reneetown,Oregon,Central,PROD-1027,Furniture,Chairs,More Chairs,476.27,Aug,2022
+ORD-1458,2021-01-30,2021-02-03,CUST-345,Corporate,United States,North Cassandraton,Pennsylvania,West,PROD-1348,Office Supplies,Paper,Hour Paper,841.9,Jan,2021
+ORD-1459,2020-05-24,2020-05-28,CUST-454,Home Office,United States,Harringtonchester,Texas,Central,PROD-9634,Furniture,Bookcases,Sell Bookcases,1826.03,May,2020
+ORD-1460,2021-12-16,2021-12-21,CUST-286,Corporate,United States,Jasonstad,Michigan,Central,PROD-7878,Furniture,Bookcases,Science Bookcases,377.83,Dec,2021
+ORD-1461,2022-04-12,2022-04-16,CUST-887,Consumer,United States,Alyssaland,New Jersey,South,PROD-3930,Office Supplies,Paper,She Paper,1752.56,Apr,2022
+ORD-1462,2021-06-30,2021-07-01,CUST-620,Home Office,United States,Rodriguezfort,Wisconsin,Central,PROD-2335,Office Supplies,Storage,Group Storage,953.14,Jun,2021
+ORD-1463,2021-07-14,2021-07-15,CUST-644,Corporate,United States,East Lisaview,Texas,Central,PROD-7256,Office Supplies,Binders,Memory Binders,1842.98,Jul,2021
+ORD-1464,2020-08-27,2020-09-01,CUST-232,Consumer,United States,Port Derekborough,Kansas,East,PROD-1139,Office Supplies,Storage,Consider Storage,1219.29,Aug,2020
+ORD-1465,2021-04-12,2021-04-17,CUST-845,Consumer,United States,West Robert,Delaware,South,PROD-4014,Furniture,Tables,Air Tables,1227.39,Apr,2021
+ORD-1466,2021-07-22,2021-07-24,CUST-103,Consumer,United States,East Thomas,New Hampshire,South,PROD-8459,Technology,Machines,Poor Machines,1875.34,Jul,2021
+ORD-1467,2021-11-02,2021-11-03,CUST-177,Corporate,United States,Evansshire,Tennessee,West,PROD-2449,Technology,Machines,Fire Machines,1905.93,Nov,2021
+ORD-1468,2021-11-08,2021-11-11,CUST-537,Home Office,United States,North Andrew,South Carolina,South,PROD-8790,Technology,Accessories,Painting Accessories,758.44,Nov,2021
+ORD-1469,2020-02-16,2020-02-18,CUST-834,Corporate,United States,Carrollberg,Nebraska,East,PROD-1725,Furniture,Tables,Leave Tables,102.03,Feb,2020
+ORD-1470,2021-03-22,2021-03-23,CUST-665,Home Office,United States,Cruzstad,Alabama,South,PROD-6026,Office Supplies,Paper,Make Paper,1373.06,Mar,2021
+ORD-1471,2020-01-15,2020-01-20,CUST-176,Home Office,United States,West Barbara,Michigan,South,PROD-3463,Furniture,Chairs,Develop Chairs,1500.52,Jan,2020
+ORD-1472,2021-03-08,2021-03-10,CUST-333,Corporate,United States,East Susanchester,Arkansas,East,PROD-8357,Office Supplies,Paper,Congress Paper,522.52,Mar,2021
+ORD-1473,2022-07-16,2022-07-20,CUST-523,Home Office,United States,Nancymouth,Michigan,West,PROD-7488,Furniture,Chairs,Explain Chairs,1256.28,Jul,2022
+ORD-1474,2021-03-28,2021-04-01,CUST-711,Consumer,United States,Lake Amanda,Kansas,West,PROD-1560,Office Supplies,Paper,Teach Paper,462.45,Mar,2021
+ORD-1475,2022-03-07,2022-03-09,CUST-181,Corporate,United States,New Bethanyview,Colorado,East,PROD-8536,Technology,Phones,Form Phones,1061.41,Mar,2022
+ORD-1476,2020-04-04,2020-04-05,CUST-675,Corporate,United States,Lake Matthewhaven,Missouri,Central,PROD-3631,Office Supplies,Storage,Want Storage,28.15,Apr,2020
+ORD-1477,2020-08-16,2020-08-17,CUST-579,Corporate,United States,East Ashley,Florida,West,PROD-5992,Office Supplies,Paper,Call Paper,1237.57,Aug,2020
+ORD-1478,2020-07-15,2020-07-19,CUST-465,Corporate,United States,Port Matthew,Pennsylvania,Central,PROD-1957,Furniture,Bookcases,Consumer Bookcases,776.45,Jul,2020
+ORD-1479,2021-11-13,2021-11-14,CUST-108,Consumer,United States,New Jessica,Michigan,South,PROD-4208,Technology,Phones,Policy Phones,1363.25,Nov,2021
+ORD-1480,2021-10-16,2021-10-21,CUST-833,Consumer,United States,Nelsonstad,Pennsylvania,East,PROD-3852,Office Supplies,Storage,Close Storage,1375.12,Oct,2021
+ORD-1481,2021-07-28,2021-07-31,CUST-253,Corporate,United States,New Katherineside,Pennsylvania,West,PROD-5345,Furniture,Bookcases,Story Bookcases,311.8,Jul,2021
+ORD-1482,2020-09-13,2020-09-14,CUST-465,Home Office,United States,Garrettport,Florida,East,PROD-4284,Office Supplies,Binders,Write Binders,986.73,Sep,2020
+ORD-1483,2021-04-12,2021-04-17,CUST-126,Corporate,United States,Marthaport,Nevada,East,PROD-6922,Furniture,Chairs,Base Chairs,657.11,Apr,2021
+ORD-1484,2021-09-05,2021-09-06,CUST-230,Consumer,United States,Judithmouth,California,South,PROD-1645,Technology,Machines,Institution Machines,1789.51,Sep,2021
+ORD-1485,2022-09-11,2022-09-12,CUST-712,Home Office,United States,Paulborough,Washington,Central,PROD-1477,Furniture,Chairs,Discuss Chairs,1289.75,Sep,2022
+ORD-1486,2022-05-25,2022-05-28,CUST-835,Home Office,United States,Nicolechester,Arizona,South,PROD-6646,Technology,Machines,Environment Machines,146.66,May,2022
+ORD-1487,2022-07-06,2022-07-09,CUST-483,Corporate,United States,Alexandermouth,Idaho,Central,PROD-2422,Office Supplies,Paper,Travel Paper,1596.55,Jul,2022
+ORD-1488,2021-11-11,2021-11-12,CUST-213,Consumer,United States,Kellymouth,Indiana,South,PROD-4560,Furniture,Chairs,Involve Chairs,183.8,Nov,2021
+ORD-1489,2022-07-07,2022-07-12,CUST-780,Home Office,United States,South Carlos,North Carolina,West,PROD-2293,Technology,Machines,Share Machines,1301.14,Jul,2022
+ORD-1490,2020-08-19,2020-08-22,CUST-659,Consumer,United States,Elizabethshire,Washington,East,PROD-7840,Furniture,Bookcases,Approach Bookcases,76.02,Aug,2020
+ORD-1491,2022-09-23,2022-09-24,CUST-729,Consumer,United States,Leviburgh,Ohio,Central,PROD-7082,Furniture,Tables,Once Tables,1055.81,Sep,2022
+ORD-1492,2022-03-06,2022-03-10,CUST-685,Corporate,United States,Browningshire,Alaska,West,PROD-6752,Technology,Accessories,About Accessories,38.4,Mar,2022
+ORD-1493,2021-07-13,2021-07-18,CUST-982,Corporate,United States,Port Beth,Alaska,East,PROD-5616,Office Supplies,Paper,View Paper,1835.11,Jul,2021
+ORD-1494,2022-06-21,2022-06-26,CUST-789,Corporate,United States,Carterport,Rhode Island,East,PROD-1353,Furniture,Chairs,Finish Chairs,165.81,Jun,2022
+ORD-1495,2021-12-25,2021-12-28,CUST-823,Corporate,United States,Anthonyport,Tennessee,East,PROD-6653,Office Supplies,Paper,Last Paper,302.29,Dec,2021
+ORD-1496,2021-12-30,2022-01-03,CUST-341,Corporate,United States,Micheleshire,Colorado,East,PROD-7511,Furniture,Bookcases,Prove Bookcases,491.86,Dec,2021
+ORD-1497,2022-03-26,2022-03-29,CUST-510,Corporate,United States,Jaclyntown,Oklahoma,Central,PROD-7067,Furniture,Tables,According Tables,1034.94,Mar,2022
+ORD-1498,2020-03-10,2020-03-14,CUST-795,Corporate,United States,South Nicholaschester,Ohio,South,PROD-8383,Technology,Machines,Arm Machines,1279.25,Mar,2020
+ORD-1499,2020-03-25,2020-03-29,CUST-741,Corporate,United States,South Abigailshire,Massachusetts,West,PROD-9314,Technology,Phones,Between Phones,632.5,Mar,2020
+ORD-1500,2021-07-17,2021-07-19,CUST-773,Home Office,United States,North Penny,Pennsylvania,East,PROD-8215,Furniture,Chairs,Total Chairs,32.08,Jul,2021
